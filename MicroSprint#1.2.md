@@ -56,6 +56,8 @@ https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
 
 *Insights*
 
+* 
+
 *Summary*
 
 # Brainstorming process
