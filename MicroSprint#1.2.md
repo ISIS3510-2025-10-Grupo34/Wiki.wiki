@@ -27,3 +27,16 @@ Transcript
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/cf801eb5-294f-49d4-b405-2ac23a9920c6" />
 
 
+## Interviewer: Juan Felipe Caraballo
+*Interview with Mónica, student from Universidad de Los Andes*
+
+*Audio interview*
+
+https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
+
+
+*Transcript*
+
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/f101c848-6c5f-4ab4-89aa-dbef00aa191d" />
+
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/e2a171a3-5c96-4d55-928d-99a845bb59f5" />
