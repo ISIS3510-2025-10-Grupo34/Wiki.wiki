@@ -22,7 +22,8 @@ https://github.com/user-attachments/assets/8e21be8e-4ad1-43c8-a2c5-365e143ea504
 
 Transcript
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/ba308c9e-0d92-463f-bd33-1de842550f67" />  
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/9be628df-dbee-47c1-995d-734bd228b3c9" />
+
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/cf801eb5-294f-49d4-b405-2ac23a9920c6" />
 
 
