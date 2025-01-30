@@ -7,17 +7,16 @@ https://github.com/user-attachments/assets/787752ae-700b-4e73-b82d-804db8aedc77
 ## Interviewer: Maria Fernanda De la Hoz
 *Trasnscript*
 
-
-
-
-
-
 ![image](https://github.com/user-attachments/assets/834fb2f5-165a-4dfc-b693-46cde1b945c7)
 
 
 *Audio interview*
 
 https://github.com/user-attachments/assets/b0512a4b-2ac3-4dfb-9e88-91b3c63f056a
+
+*Interview Summary*
+
+https://github.com/user-attachments/assets/a98406fb-d45c-48ed-b2f3-369f77c4325d
 
 
 
