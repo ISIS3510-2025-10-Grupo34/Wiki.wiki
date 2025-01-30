@@ -18,6 +18,8 @@ https://github.com/user-attachments/assets/b0512a4b-2ac3-4dfb-9e88-91b3c63f056a
 
 https://github.com/user-attachments/assets/a98406fb-d45c-48ed-b2f3-369f77c4325d
 
+*Insights*
+![image](https://github.com/user-attachments/assets/bced2576-59f9-426e-8c0c-a7212cd433ff)
 
 
 
