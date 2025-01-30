@@ -46,6 +46,17 @@ https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
 
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/e2a171a3-5c96-4d55-928d-99a845bb59f5" />
 
+## Interviewer: Andrés Felipe Cordero
+*Interview with Mariana, student from Universidad de Los Andes*
+
+*Transcript*
+
+
+
+*Insights*
+
+*Summary*
+
 # Brainstorming process
 Based on the insights gathered from the interviews we conducted, we identified two key challenges that are both relevant and feasible to address: the difficulty of connecting with students from different academic programs and the need for academic support within the university. To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application. We considered various features and tools that such an app could offer and organized our ideas in the following board.
 
