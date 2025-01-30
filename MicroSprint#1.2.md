@@ -19,8 +19,7 @@ https://github.com/user-attachments/assets/787752ae-700b-4e73-b82d-804db8aedc77
 https://github.com/user-attachments/assets/8e21be8e-4ad1-43c8-a2c5-365e143ea504
 
 ## Interviewer: Juan Sebastian Pinzon Sampedro
-
-Transcript
+*Interview with Santiago an Universidad Nacional student*
 
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/4ef181f9-7e8f-4902-8430-48dd2afd7f0e" />
 
