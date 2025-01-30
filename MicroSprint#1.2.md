@@ -56,9 +56,15 @@ https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
 
 *Insights*
 
-* 
+* Mariana generally has a positive experience navigating the campus. However, large crowds between classes usually ruins her experience.
+* She has used maps that the university provided to locate the buildings she need to go. To find specific classrooms she usually asks to the university staff or other students.
+* Mariana suggests creating an app or web service that provides detailed directions to both buildings and classrooms and specify the routes to the desired destination. She believes a mobile app would be more effective than printed maps because of it's accessibility.
+* She also supports integrating the app with other campus services, such as event notifications and transportation schedules.
 
 *Summary*
+
+https://github.com/user-attachments/assets/e5c29582-157a-42e0-b5c4-db60746c6092
+
 
 # Brainstorming process
 Based on the insights gathered from the interviews we conducted, we identified two key challenges that are both relevant and feasible to address: the difficulty of connecting with students from different academic programs and the need for academic support within the university. To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application. We considered various features and tools that such an app could offer and organized our ideas in the following board.
