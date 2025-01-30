@@ -51,7 +51,8 @@ https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
 
 *Transcript*
 
-
+![Transcript_1](https://github.com/user-attachments/assets/fb0ab0e8-0e61-40a8-bdfe-b0335c7f954b)
+![Transcript_2](https://github.com/user-attachments/assets/bc341f7f-073e-4e33-9bb8-9b521b47b6db)
 
 *Insights*
 
