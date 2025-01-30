@@ -12,11 +12,15 @@ https://github.com/user-attachments/assets/787752ae-700b-4e73-b82d-804db8aedc77
 
 
 
-![image](https://github.com/user-attachments/assets/193d934f-4ec0-4f8d-9ff3-5edb66e1b57d)
+![image](https://github.com/user-attachments/assets/834fb2f5-165a-4dfc-b693-46cde1b945c7)
+
 
 *Audio interview*
 
-https://github.com/user-attachments/assets/8e21be8e-4ad1-43c8-a2c5-365e143ea504
+https://github.com/user-attachments/assets/b0512a4b-2ac3-4dfb-9e88-91b3c63f056a
+
+
+
 
 ## Interviewer: Juan Sebastian Pinzon Sampedro
 *Interview with Santiago a physics student from Universidad Nacional*
