@@ -53,3 +53,9 @@ Based on the insights gathered from the interviews we conducted, we identified t
 
 
 
+# Peer tutor app Journey map
+<img width="890" alt="image" src="https://github.com/user-attachments/assets/53692634-2fbb-463f-981d-a32755d712c8" />
+
+You can see the journey map in more detail here: https://miro.com/app/board/uXjVLmcWyB4=/?share_link_id=384575182345
+
+
