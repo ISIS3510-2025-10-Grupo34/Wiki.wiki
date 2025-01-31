@@ -1,3 +1,10 @@
+# Problem selected on the padlet
+
+- Tutor app
+- Parqueaderos
+- Encuenotros
+- Campus map
+
 # Interviews
 ## Interview Structure
 ![image](https://github.com/user-attachments/assets/a18aebae-9c6e-426c-a017-b2d76cf135a3)
