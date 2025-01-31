@@ -1,4 +1,8 @@
 # Interviews
+## Interview Structure
+![image](https://github.com/user-attachments/assets/a18aebae-9c6e-426c-a017-b2d76cf135a3)
+![image](https://github.com/user-attachments/assets/db316432-fc19-4bec-b460-796c53554d48)
+
 ## Interviewer: Jonathan Rivera
 *Interview with Alejandra, Philosophy student from Universidad de los Andes*
 
