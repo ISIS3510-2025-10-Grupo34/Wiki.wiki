@@ -159,6 +159,38 @@ https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
 
 * The parking users include students, faculty, and staff who rely on their cars. University administrators and parking operators also play a role in managing availability and potential solutions.
 
+*Structure of the Interview*
+
+1. Introduction
+- **Do you agree with the recording of this interview?**  
+  **→ Purpose:** Obtain consent for recording the interview.  
+
+2. Current Parking Experience
+- **What has your experience been like looking for parking at the Universidad de Los Andes?**  
+  **→ Purpose:** Understand the general parking experience and common challenges faced by users.  
+
+- **Have your plans for the day ever changed because of the time you have to spend waiting?**  
+  **→ Purpose:** Identify how parking difficulties impact daily routines and schedules.  
+
+3. Use of Technology for Parking
+- **Have you ever used an app to help you check which parking spaces are empty?**  
+  **→ Purpose:** Assess familiarity with and use of existing technological solutions for parking.  
+
+- **If there were an application that would give you that information in real time, at what point in your daily routine would you use it?**  
+  **→ Purpose:** Determine when users would interact with a parking app and how it would fit into their routine.  
+
+4. Features & Willingness to Pay
+- **Would you prefer an application that only helps you look at the spaces that are empty, or are you interested in an application that also helps you reserve the space?**  
+  **→ Purpose:** Identify user preferences between real-time availability and reservation functionality.  
+
+- **And would you agree to pay a fee for this space reservation?**  
+  **→ Purpose:** Evaluate willingness to pay for a reserved parking spot.  
+
+5. User Contribution to the System
+- **Do you think people would take the time to report on the application which space they left empty in the parking lot?**  
+  **→ Purpose:** Assess whether users would actively contribute to keeping the app updated with available spaces.  
+
+
 
 ## Interviewer: Andrés Felipe Cordero
 *Interview with Mariana, student from Universidad de Los Andes*
