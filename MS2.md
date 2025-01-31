@@ -149,6 +149,17 @@ https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
 
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/e2a171a3-5c96-4d55-928d-99a845bb59f5" />
 
+*Insights*
+
+* The parking users wait in long lines inside their cars, checking the time anxiously while hoping to find a spot. If they arrive early, they park easily, but during peak hours, they face long waits and frustration.
+
+* They frequently adjust their schedules to secure parking, sometimes arriving hours early or switching to alternative transportation. The uncertainty causes stress and disrupts their daily routines.
+
+* They seek efficiency and control over their time. Since parking is unpredictable, they take drastic measures to avoid being late. A reservation system appeals to them because it provides certainty.
+
+* The parking users include students, faculty, and staff who rely on their cars. University administrators and parking operators also play a role in managing availability and potential solutions.
+
+
 ## Interviewer: Andrés Felipe Cordero
 *Interview with Mariana, student from Universidad de Los Andes*
 
