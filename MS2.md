@@ -149,6 +149,13 @@ https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
 
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/e2a171a3-5c96-4d55-928d-99a845bb59f5" />
 
+*Interview Summary*
+
+
+https://github.com/user-attachments/assets/f808213d-656b-4abd-bdb4-fb1f36dfdb11
+
+
+
 *Insights*
 
 * The parking users wait in long lines inside their cars, checking the time anxiously while hoping to find a spot. If they arrive early, they park easily, but during peak hours, they face long waits and frustration.
