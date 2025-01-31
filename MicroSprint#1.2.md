@@ -27,10 +27,75 @@ https://github.com/user-attachments/assets/a98406fb-d45c-48ed-b2f3-369f77c4325d
 ## Interviewer: Juan Sebastian Pinzon Sampedro
 *Interview with Santiago a physics student from Universidad Nacional*
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/4ef181f9-7e8f-4902-8430-48dd2afd7f0e" />
+##### Sebastian: Hi, my name is Sebastian Pinzon I've come today to ask you some questions, but first do you authorize the recording of this interview?
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/cf801eb5-294f-49d4-b405-2ac23a9920c6" />
+Santiago: Yes, I authorize.
 
+##### Sebastian: Can you introduce yourself and tell us a little about what you do?
+
+Santiago: Hi, my name is Santiago and I'm a chill 22 years old, physics student from Universidad Nacional.
+
+##### Sebastian: Have you ever struggled with any subject?
+
+Santiago: Yeah, a couple of times.
+
+##### Sebastian: What did you do to overcome that struggle?
+
+Santiago: I usually ask one of my classmates for an explanation
+
+##### Sebastian: Did you ever think about going to a tutoring session?
+
+Santiago: Yes, but I've never gone.
+
+##### Sebastian: How did you hear about this session?
+
+Santiago: Most of the time my classmates mention them to me, or a professor recommends them.
+
+##### Sebastian: How would you have wanted to hear about them?
+
+Santiago: I think they I heard about them is fine.
+
+##### Sebastian: Why did go or didn't go to the tutoring session?
+
+Santiago: It doesn't fit my schedule, or the places are too difficult to get to, or sometimes I consider the tutors are not good enough.
+
+##### Sebastian: Do you wish you would have known about tutoring sessions about other subjects?
+
+Santiago: Yes, at least I think being aware about the tutoring sessions of all subjects leave me the chance to choose if I need those
+
+##### Sebastian: What information would you have liked to know before the session?
+
+Santiago: The tutor, the current subject, time, place and length of the session
+
+##### Sebastian: Have you considered doing tutoring yourself?
+
+Santiago: Yes, I currently do tutoring Session.
+
+##### Sebastian: Why would you decide to do tutoring?
+
+Santiago: I think there are lots of tutors who are not good enough, in addition, group learning is a good way to make some money, also teaching helps my learning process as well.
+
+##### Sebastian: What do you think would be a challenge for you?
+
+Santiago: Everyone has their own strengths and weaknesses, so you must adapt the way you teach for each student, that's why I think group sessions are a big challenge
+
+##### Sebastian: Do you think there is need to connect teachers and students?
+
+Santiago: Completely, there are lots of students who can't find those opportunities.
+
+##### Sebastian: How do you think would be a good way to connect them?
+
+Santiago: I think establish places for mentoring where you can always find someone available to help you with any question you might have.
+
+*Insights*
+- Santiago finds a need to know the requirements of his students beforehand useful to prepare for his tutoring sessions.
+- He thinks mouth to mouth advertising is good way to promote tutoring
+- He believes doing tutoring has helped him as a student to practice topics he already knows
+- Having a common space were tutors and students can meet would be good way to connect them
+
+*Summary*
+
+https://github.com/user-attachments/assets/cb8a9d51-3dec-4714-8317-5cd08c81b6f4
 
 ## Interviewer: Juan Felipe Caraballo
 *Interview with Mónica, student from Universidad de Los Andes*
