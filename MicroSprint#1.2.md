@@ -65,17 +65,62 @@ https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
 
 https://github.com/user-attachments/assets/e5c29582-157a-42e0-b5c4-db60746c6092
 
+## Interviewer: Juan Felipe Caraballo
+*Interview with Mónica, student from Universidad de Los Andes*
+
+*Audio interview*
+
+https://github.com/user-attachments/assets/62504b08-c2de-4ec2-bde0-7c04b9a90243
+
+
+*Transcript*
+
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/f101c848-6c5f-4ab4-89aa-dbef00aa191d" />
+
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/e2a171a3-5c96-4d55-928d-99a845bb59f5" />
+
+## Interviewer: Sergio Franco Pineda
+*Interview with Nataly, student from Universidad de Los Andes*
+
+*Audio interview*
+
+https://github.com/user-attachments/assets/14ac56ec-1c99-42e2-b879-2ae7a5c8f003
+
+
+*Transcript*
+
+https://docs.google.com/document/d/1dFRb9wOX-RtGPnki8rojtFxI0g_llQ_iUeaiR5PEp-c/edit?usp=sharing
+
+*Insights*
+
+Common Academic Difficulties:
+
+Nataly identified Linear Algebra as one of the most difficult subjects, especially because of its abstract nature.
+Although not all students fail this subject, it is one of the most challenging within their major.
+This suggests that abstract or technical subjects are often more difficult for students and may require specialized tutoring.
+Access to Current Tutoring:
+
+The university offers tutoring through “Pentagon,” which facilitates access within class hours (8 AM - 5 PM).
+Outside options are often more problematic due to late schedules and large groups, which reduces the effectiveness of learning.
+This indicates that availability and customization of tutoring outside of university hours remains an issue.
+
+Problems with External Tutoring:
+
+Inflexible schedules: Many sessions were held late at night, making attendance difficult.
+Large groups: Lack of interaction and speed of teaching made learning difficult.
+Inefficient booking process: It was done by mail or WhatsApp, which did not guarantee speed or clarity in management.
+Desired Characteristics in a Solution:
+
+Personalized tutorials: Individual or in small groups.
+Subject and teacher specific: Material tailored to specific courses and teachers.
+Structured booking system: A website or app with clear tutoring options, payments and real-time availability.
 
 # Brainstorming process
 Based on the insights gathered from the interviews we conducted, we identified two key challenges that are both relevant and feasible to address: the difficulty of connecting with students from different academic programs and the need for academic support within the university. To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application. We considered various features and tools that such an app could offer and organized our ideas in the following board.
 
 ![image](https://github.com/user-attachments/assets/2d5185a1-6769-483e-922f-6a61ff920d7e)
 
-
-
 # Peer tutor app Journey map
 <img width="890" alt="image" src="https://github.com/user-attachments/assets/53692634-2fbb-463f-981d-a32755d712c8" />
 
 You can see the journey map in more detail here: https://miro.com/app/board/uXjVLmcWyB4=/?share_link_id=384575182345
-
-
