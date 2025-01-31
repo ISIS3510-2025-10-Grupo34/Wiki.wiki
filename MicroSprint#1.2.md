@@ -2,7 +2,34 @@
 ## Interviewer: Jonathan Rivera
 *Interview with Alejandra, Philosophy student from Universidad de los Andes*
 
+**Interview Structure**
+
+"How often do you interact with students that are in your major and that are outside your major?"
+Purpose: To understand the frequency of interaction within the student community, both within the major and across different majors. This helps identify the level of social integration and if students are exposed to diverse groups within the university.
+
+"Do you feel that the current communication methods provided by the university (e.g., email, institutional channels) are effective in helping students connect with one another? Why or why not?"
+Purpose: To assess the effectiveness of the current communication channels used by the university. This helps determine if the existing tools are sufficient or if they hinder students' ability to connect with each other.
+
+"What challenges have you faced when trying to connect with other students or integrate into the university community?"
+Purpose: To explore the obstacles students face in forming relationships and integrating into the university environment. This will highlight potential areas where the institution could improve its support for student interaction.
+
+"How do you believe meeting people and creating community affects the overall college experience?"
+Purpose: To gauge the importance of social connections and community-building on students' overall college experience. This question will provide insight into how students perceive the value of interaction in shaping their academic and personal growth.
+
+**Interview summary** ( _Audio is actually 4:50. When converted to mp4 (in order to upload it to the wiki) a few seconds get added to the end of the audio_ )
+
 https://github.com/user-attachments/assets/787752ae-700b-4e73-b82d-804db8aedc77
+
+**Insights**
+1. * Alejandra doesn’t interact with people in her major outside of class. It’s possible that the reason behind this is that some students are more focused on their academic interests than on making friends in class. It seems that students in some majors, like psychology, are easier to befriend or at least are more open to making friends. This could be related to the social skills of the students, as some majors attract students with better social skills.
+
+1. * The university’s official communication channels are not very effective in helping students connect with one another. This is likely because they are not designed to facilitate student connections but merely serve as a tool for communicating with university members. In response, students and other community members have created unofficial channels in an attempt to foster connections between students. This indicates that there is a demand for tools that help students connect with each other.
+
+1. * It can be difficult for some students to connect with existing student-made communities, as these often focus on specific interests that appeal to only a small niche of students. It is possible to assume that there are not many of these groups, so they do not cover a wide variety of interests that many students might have.
+
+1. * Students usually form friend groups when they enter college, so they are not as open to meeting people outside of those groups. This may leave students who didn’t form close friend groups at the beginning of their college careers feeling isolated.
+
+1. * Students have a need to connect with others in college because, since they spend a lot of time there, sharing the experience with others can greatly enhance their overall experience. Additionally, these connections can help them develop a network that could assist them in their professional aspirations.
 
 ## Interviewer: Maria Fernanda De la Hoz
 *Trasnscript*
