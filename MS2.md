@@ -42,6 +42,11 @@ https://github.com/user-attachments/assets/787752ae-700b-4e73-b82d-804db8aedc77
 
 1. * Students have a need to connect with others in college because, since they spend a lot of time there, sharing the experience with others can greatly enhance their overall experience. Additionally, these connections can help them develop a network that could assist them in their professional aspirations.
 
+**Full Interview**
+
+https://github.com/user-attachments/assets/6143b014-f695-4707-88e2-d0d896771fe3
+
+
 ## Interviewer: Maria Fernanda De la Hoz
 *Trasnscript*
 
