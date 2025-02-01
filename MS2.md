@@ -261,7 +261,13 @@ Based on the insights gathered from the interviews we conducted, we identified t
 
 ![image](https://github.com/user-attachments/assets/2d5185a1-6769-483e-922f-6a61ff920d7e)
 
-# Peer tutor app Journey map
+# Journey Maps
+
+## Peer Tutor #1 (Student perspective)
 <img width="890" alt="image" src="https://github.com/user-attachments/assets/53692634-2fbb-463f-981d-a32755d712c8" />
 
 You can see the journey map in more detail here: https://miro.com/app/board/uXjVLmcWyB4=/?share_link_id=384575182345
+## Peer Tutor #2 (Tutor perspective)
+![image](https://github.com/user-attachments/assets/7273878d-319a-4f36-842a-2c095cb26efd)
+
+You can see the journey map in more detail here: https://miro.com/welcomeonboard/bGY1RWM1bHR6bU55MXo1YjVmRi9pTUFPWHV4ME1WSlJoWGoza1pMZ242WVd6M01ZbDB0NlV3Q0l0STN6RTNXUWMrcVowQURrbG52YUQvYVR6bWtkc3duNGl0eXRrcVM3ZitoWEFUb0ZyYk16NEFic2p0Zk11bkk0UVMydGNaTnQhZQ==?share_link_id=143912708755
