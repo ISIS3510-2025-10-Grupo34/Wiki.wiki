@@ -396,7 +396,7 @@ To tackle these issues, we conducted a brainstorming session to explore potentia
 
 ## Coloring by difficult from green (easy to implement and fundamental) to red (hard to implement but nice to have)
 
-<img width="964" alt="image" src="https://github.com/user-attachments/assets/c1e3cdd4-67d4-4610-abca-b1c5a95a2d87" />
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/2c27a88d-7007-43b7-844e-6c8e568aa7ab" />
 
 ## Sorting by categories
 
