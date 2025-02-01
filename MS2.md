@@ -422,5 +422,5 @@ You can see the journey map in more detail here: https://miro.com/app/board/uXjV
 Figma view: https://www.figma.com/design/tg7ke1ssZBhdmaBwDWiQJC/Wireframe?node-id=1007-161&t=pz194RnprmHCMuqj-1
 
 ## Video
-
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_riverao_uniandes_edu_co/EfNGG7rJWTxOrng5YeUcs80BVo-vuJGeLC6SnI_SoNZcbQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GVWQ02
 ...
