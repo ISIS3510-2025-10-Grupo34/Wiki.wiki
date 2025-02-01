@@ -228,38 +228,50 @@ https://github.com/user-attachments/assets/e5c29582-157a-42e0-b5c4-db60746c6092
 ## Interviewer: Sergio Franco Pineda
 *Interview with Nataly, student from Universidad de Los Andes*
 
-*Audio interview*
+*Interview structure*
+
+Generate curiosity
+What do you study?
+Based on your experience, which is the most difficult class in your career?
+Had 50% of the students or more per semester lost this class?
+
+Focused curiosity
+What would you say are the main reasons for this class to be so difficult to you?
+In that class did you as a tutor?
+It’s easy to find a space between classes to meet this tutors?
+Have you tried tutoring sessions with people external to your university?
+In general, what is the procces you would follow to find a tutor? or maybe you don’t have it clear?
+
+Confrontational curiosity
+Do you think those problems can be solved with a app specialized for tutors in your career?
+If you would love to use this app, how do you imagine the perfect flow to schedule a tutoring withing this app? I mean step one, two, three, etc.
+What information would you like to know about your tutor before schedule a tutoring session?
+
+*Summary*
+
+https://github.com/user-attachments/assets/a13cc398-eaac-4a00-920b-cc706b0260c6
+
+*Interview*
 
 https://github.com/user-attachments/assets/14ac56ec-1c99-42e2-b879-2ae7a5c8f003
-
 
 *Transcript*
 
 https://docs.google.com/document/d/1dFRb9wOX-RtGPnki8rojtFxI0g_llQ_iUeaiR5PEp-c/edit?usp=sharing
 
+*Situations*
+
 *Insights*
 
-Common Academic Difficulties:
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | Nataly is struggling with Linear Algebra, which she finds abstract and difficult. | She feels frustrated and overwhelmed, as she finds it hard to grasp the concepts. | The subject's abstract nature makes it difficult for many students, not just Nataly. This challenge is common in technical fields. | Nataly, a student in a technical program. |
+| 2 | The university offers tutoring through “Pentagon” during the day. | Students appreciate the availability during regular hours, but the service doesn't extend outside these times. | The limited hours make it difficult for students with other commitments to access tutoring, leading to a need for flexible options. | University students who are enrolled in the program. |
+| 3 | Many external tutoring options are problematic, especially due to inflexible schedules and large group sizes. | Students find it hard to attend sessions because of timing, and the lack of interaction makes learning less effective. | The tutors’ late-night schedules and large group sizes are not conducive to effective learning, making it hard for students to engage with the material. | Students seeking external tutoring options outside of the university. |
+| 4 | Students desire personalized tutoring, either individually or in small groups. | They are looking for more attention from the tutor to grasp concepts better and learn more effectively. | Personalized tutoring would allow for tailored explanations and better interaction, addressing the common struggles with abstract subjects. | Students who need more focused and customized tutoring experiences. |
+| 5 | Students prefer tutoring options that are subject-specific and tailored to their course needs. | They want to ensure the tutor has the expertise related to their specific challenges in the subject matter. | Having a tutor familiar with their exact course content would help students grasp difficult concepts faster and more thoroughly. | Students enrolled in specific subjects or courses. |
+| 6 | There is a need for a structured and clear booking system for tutoring. | Students find the current system cumbersome, with unclear communication through email or WhatsApp. | A structured online platform would simplify the booking process, reduce confusion, and increase efficiency for students seeking help. | Students seeking a more streamlined and user-friendly booking experience. |
 
-Nataly identified Linear Algebra as one of the most difficult subjects, especially because of its abstract nature.
-Although not all students fail this subject, it is one of the most challenging within their major.
-This suggests that abstract or technical subjects are often more difficult for students and may require specialized tutoring.
-Access to Current Tutoring:
-
-The university offers tutoring through “Pentagon,” which facilitates access within class hours (8 AM - 5 PM).
-Outside options are often more problematic due to late schedules and large groups, which reduces the effectiveness of learning.
-This indicates that availability and customization of tutoring outside of university hours remains an issue.
-
-Problems with External Tutoring:
-
-Inflexible schedules: Many sessions were held late at night, making attendance difficult.
-Large groups: Lack of interaction and speed of teaching made learning difficult.
-Inefficient booking process: It was done by mail or WhatsApp, which did not guarantee speed or clarity in management.
-Desired Characteristics in a Solution:
-
-Personalized tutorials: Individual or in small groups.
-Subject and teacher specific: Material tailored to specific courses and teachers.
-Structured booking system: A website or app with clear tutoring options, payments and real-time availability.
 
 # Brainstorming process
 Based on the insights gathered from the interviews we conducted, we identified two key challenges that are both relevant and feasible to address: the difficulty of connecting with students from different academic programs and the need for academic support within the university. To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application. We considered various features and tools that such an app could offer and organized our ideas in the following board.
