@@ -417,11 +417,9 @@ You can see the journey map in more detail here: https://miro.com/app/board/uXjV
 
 # Prototyping
 
-Figma view: https://www.figma.com/design/tg7ke1ssZBhdmaBwDWiQJC/Wireframe?node-id=1007-161&t=pz194RnprmHCMuqj-1
-
 ## Wireframes
 
-...
+Figma view: https://www.figma.com/design/tg7ke1ssZBhdmaBwDWiQJC/Wireframe?node-id=1007-161&t=pz194RnprmHCMuqj-1
 
 ## Video
 
