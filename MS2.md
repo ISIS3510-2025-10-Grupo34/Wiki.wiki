@@ -257,7 +257,114 @@ https://github.com/user-attachments/assets/14ac56ec-1c99-42e2-b879-2ae7a5c8f003
 
 *Transcript*
 
-https://docs.google.com/document/d/1dFRb9wOX-RtGPnki8rojtFxI0g_llQ_iUeaiR5PEp-c/edit?usp=sharing
+Tú - 8:39 PM:
+Hello. Nataly. How are you? 
+
+Nataly Romero - 8:39 PM:
+Hi. Sergio fine. Thank you. 
+
+Tú - 8:39 PM:
+so we are here because we are trying  trying to create something new to  solve a problem again. You can't give  right answers for that. So the first So, the first thing is to put  everything into context, you are a  university student. The context is about students university courses and  all about that. So, What are you study? 
+
+Nataly Romero - 8:39 PM:
+mmm, I'm studying environmental engineering 
+
+Tú - 8:39 PM:
+Okay, so I'm based on your experience. What's been the most difficult  subject for you? 
+
+Nataly Romero - 8:39 PM:
+Mmm, I think that in my degree, I'd say it's been linear algebra. 
+
+Tú - 8:39 PM:
+Okay, so, and do you think that in a  semester or a course was the people tend to feel that subject 
+
+Nataly Romero - 8:40 PM:
+Mmm. I wouldn't say most but it's very close to health honestly. 
+
+Tú - 8:40 PM:
+And why do you think that subject is so difficult in general or in your  case? Specifically, what would you say? What are the main reasons? It was hard for you. 
+
+Nataly Romero - 8:40 PM:
+I think for me, I think that a linear algebra. Was difficult because it deals a lot with the abstract side of algebra and the  mathematics in general. So it's so difficult for me that part it's a type of topic that I've always  struggle with the more abstract concepts. I think that That was the main reason. 
+
+Tú - 8:41 PM:
+And when you were studying it to  subject, did you have access to to train teaching assistant for the same  subject? 
+
+Nataly Romero - 8:41 PM:
+Mmm. I yes at the university. There's something called the Pentagona, which is Turing service. For also, for  all subjects and related to math, a like, algebra and calculus. So that's about it's available. Until of that. I also had some extra help outside the university. 
+
+Tú - 8:41 PM:
+and for those Israel subside  university, how is he was it for you to organize your schedule to attend those visions? 
+
+Nataly Romero - 8:41 PM:
+Vertical provide by the university in. It wasn't difficult because it they usually run from eight, am to five PM. So, I could go when I had for time or gaps between classes with no uses. 
+
+Tú - 8:42 PM:
+Okay. What about the help outside university? 
+
+Nataly Romero - 8:42 PM:
+Mmm, that one was in more complicated because they had very long hours. And  sometimes they sessions were in the morning or after, Or even late until Into their night, maybe like a nine to 10 pm that made, they made it a heart to  get home. 
+
+Tú - 8:42 PM:
+Got it. And in those, those are insessions apart from the time in  what was it the most complicated or  what didn't see the world with you in  terms of mythology payments or other aspects? 
+
+Nataly Romero - 8:43 PM:
+I think the most difficult part was the number of people in each stage they were after large groups which made it hard to ask questions during the lesson it was more like going in on listening to a lot of to a lot of material in a short time  without much opportunity to ask questions because things moved so fast. 
+
+Tú - 8:43 PM:
+So you have prepared something more  personalized, right? 
+
+Nataly Romero - 8:43 PM:
+Yeah, definitely. 
+
+Tú - 8:43 PM:
+and when it comes to reserving, these  totaling sessions, A was there  Anything about the process that you  found persuading? 
+
+Nataly Romero - 8:43 PM:
+Mmm. The tutoring sessions outside of the university, where usually for lab  subjects, like, does found in most engineering and science programs. And they would conduct a student through email. Send information about the sessions times payments. And so on change. You join, what's a group and  authorization would take a blazer. 
+
+Tú - 8:44 PM:
+Got it. So it's summarize. And the biggest need for things that  you have more is something more  personalized and that's very forward,  right? 
+
+Nataly Romero - 8:44 PM:
+Yeah, and if it's possible specific, determine for the cursors in Mccarrier  because in my fight, it's not always easy to find help online or to solve jobs  science. There's not enough information or the other Specially for really specific topics. 
+
+Tú - 8:45 PM:
+so, it's more valuable for you to  have something, not only  personalized, but also a specific to  your career, and even the professor, right? 
+
+Nataly Romero - 8:45 PM:
+Yeah, that would be really helpful. 
+
+Tú - 8:45 PM:
+And if there were a solution, what  would be the ideal process you to book a tutoring session? Like that?  Something, is it for you to reserve a  specialization? 
+
+Nataly Romero - 8:45 PM:
+Mmm, I think it would be the best to go to a website where All the tutoring solutions are organized by cards and section or something like that. Then you could just pick a tutorial based on ability. Make the payment and  directly agree with the tutor on the time. 
+
+Tú - 8:46 PM:
+When it comes to choosing tutors. What do you think is the most important thing to know about the future before or while making the  reservation by criteria, which consider when picking up, but 
+
+Nataly Romero - 8:46 PM:
+I think the main things would be the cause of the session and reviews from other  people who have worked a workout with the deter before. 
+
+Tú - 8:46 PM:
+Okay, so, just summarize and wrap up  your main issue. Is that you don't like or find a big group, possessions  be effective, right? 
+
+Nataly Romero - 8:46 PM:
+Yeah. And when the groups are too late, it's hard to this question. Questions. And That's make that makes difficult. 
+
+Tú - 8:46 PM:
+Got it. So to solve that you would prefer something more specialized personalizations specific to the subject. So professor and the university you would also care about  the price and tutorial reviews and choosing one, right? 
+
+Nataly Romero - 8:47 PM:
+Yeah. That by basically, the main things I consider when choosing a jitter 
+
+Tú - 8:47 PM:
+Right? Thank you so much. Nataly.  that's all for now. 
+
+Nataly Romero - 8:47 PM:
+Okay. Sergio. Thank you. 
+
 
 *Insights*
 
@@ -285,9 +392,9 @@ To tackle these issues, we conducted a brainstorming session to explore potentia
 
 <img width="967" alt="image" src="https://github.com/user-attachments/assets/fba02f55-07ef-4778-baa4-5ce46ef0a616" />
 
-## Coloring by difficult on implementation from green (easy to implement and fundamental) to red (hard to implement but nice to have)
+## Coloring by difficult from green (easy to implement and fundamental) to red (hard to implement but nice to have)
 
-<img width="967" alt="image" src="https://github.com/user-attachments/assets/7297e38d-5ea5-4a7b-a5da-43a3562780cb" />
+<img width="964" alt="image" src="https://github.com/user-attachments/assets/c1e3cdd4-67d4-4610-abca-b1c5a95a2d87" />
 
 ## Sorting by categories
 
