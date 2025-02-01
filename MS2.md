@@ -259,8 +259,6 @@ https://github.com/user-attachments/assets/14ac56ec-1c99-42e2-b879-2ae7a5c8f003
 
 https://docs.google.com/document/d/1dFRb9wOX-RtGPnki8rojtFxI0g_llQ_iUeaiR5PEp-c/edit?usp=sharing
 
-*Situations*
-
 *Insights*
 
 | Situation | What? | How? | Why? | Who? |
