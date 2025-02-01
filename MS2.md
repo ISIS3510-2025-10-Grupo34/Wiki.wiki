@@ -1,3 +1,5 @@
+Link to backlog: https://github.com/orgs/ISIS3510-2025-10-Grupo34/projects/2
+
 # Problems selected from the padlet
 
 - Tutor app
