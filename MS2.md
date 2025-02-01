@@ -270,4 +270,4 @@ You can see the journey map in more detail here: https://miro.com/app/board/uXjV
 ## Peer Tutor #2 (Tutor perspective)
 ![image](https://github.com/user-attachments/assets/7273878d-319a-4f36-842a-2c095cb26efd)
 
-You can see the journey map in more detail here: https://miro.com/welcomeonboard/bGY1RWM1bHR6bU55MXo1YjVmRi9pTUFPWHV4ME1WSlJoWGoza1pMZ242WVd6M01ZbDB0NlV3Q0l0STN6RTNXUWMrcVowQURrbG52YUQvYVR6bWtkc3duNGl0eXRrcVM3ZitoWEFUb0ZyYk16NEFic2p0Zk11bkk0UVMydGNaTnQhZQ==?share_link_id=143912708755
+You can see the journey map in more detail here: https://miro.com/app/board/uXjVLlDNmKQ=/?share_link_id=815731821067
