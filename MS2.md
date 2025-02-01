@@ -272,9 +272,28 @@ https://docs.google.com/document/d/1dFRb9wOX-RtGPnki8rojtFxI0g_llQ_iUeaiR5PEp-c/
 
 
 # Brainstorming process
-Based on the insights gathered from the interviews we conducted, we identified two key challenges that are both relevant and feasible to address: the difficulty of connecting with students from different academic programs and the need for academic support within the university. To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application. We considered various features and tools that such an app could offer and organized our ideas in the following board.
 
-![image](https://github.com/user-attachments/assets/2d5185a1-6769-483e-922f-6a61ff920d7e)
+Based on the insights gathered from the interviews for the tutors app we conducted, we identified some key challenges that are relevant and feasible to address:
+
+- Personalized tutoring sessions.
+- Specific tutors for university, course and professor.
+- Easy bookings.
+
+To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application, divided in diferent phases:
+
+## Brainstorming
+
+<img width="967" alt="image" src="https://github.com/user-attachments/assets/fba02f55-07ef-4778-baa4-5ce46ef0a616" />
+
+## Coloring by difficult on implementation from green (easy to implement and fundamental) to red (hard to implement but nice to have)
+
+<img width="967" alt="image" src="https://github.com/user-attachments/assets/7297e38d-5ea5-4a7b-a5da-43a3562780cb" />
+
+## Sorting by categories
+
+<img width="971" alt="image" src="https://github.com/user-attachments/assets/29011e4f-a0a0-4bcf-97af-352697496f6f" />
+
+Green is we are going to focus first.
 
 # Journey Maps
 
