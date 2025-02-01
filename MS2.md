@@ -1,4 +1,4 @@
-# Problem selected on the padlet
+# Problems selected from the padlet
 
 - Tutor app
 - Parqueaderos
