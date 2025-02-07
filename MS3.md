@@ -12,4 +12,20 @@ Link: https://app.mural.co/t/moviles3645/m/moviles3645/1738758036205/a167de95288
 
 Link: [Empathy map Template_2025-02-07_17-00-17.pdf](https://github.com/user-attachments/files/18709853/Empathy.map.Template_2025-02-07_17-00-17.pdf)
 
+## 3
+
+![image](https://github.com/user-attachments/assets/8f5cd927-1171-44cf-8ac3-143f40f5cd7e)
+
+## 4
+
+## 5
+
+## 6
+
 ### Personas
+
+## 1
+
+## 2
+
+## 3
