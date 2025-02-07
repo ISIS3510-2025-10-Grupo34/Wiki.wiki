@@ -1,4 +1,4 @@
-### Brainstorming Process
+# Brainstorming Process
 
 Based on the insights gathered from the interviews for the tutors app we conducted (those interviews can be seen in the section MS2), we identified some key challenges that are relevant and feasible to address:
 
@@ -10,9 +10,9 @@ To tackle these issues, we conducted a brainstorming session to explore potentia
 
 <img width="967" alt="image" src="https://github.com/user-attachments/assets/fba02f55-07ef-4778-baa4-5ce46ef0a616" />
 
-### Decision Process
+## Decision Process
 
-## Coloring by difficult
+### Coloring by difficult
 
 After presenting all the ideas we gathered (diverging), we began evaluating each one to assess its level of complexity (converging). We discussed which ideas were more challenging to implement and which were more feasible. Additionally, we explored potential combinations of ideas and identified any duplicates to eliminate.
 
@@ -20,13 +20,13 @@ The outcome of this process is represented in the following image, where ideas a
 
 ![image](https://github.com/user-attachments/assets/297bc944-260f-4d46-9b95-70d3ba51ed79)
 
-## Sorting by categories
+### Sorting by categories
 
 <img width="971" alt="image" src="https://github.com/user-attachments/assets/29011e4f-a0a0-4bcf-97af-352697496f6f" />
 
 Green is we are going to focus first.
 
-### Empathy Maps
+# Empathy Maps
 
 ## 1
 
@@ -53,14 +53,14 @@ Link: [Empathy map Template_2025-02-07_17-00-17.pdf](https://github.com/user-att
 ## 6
 ![image](https://github.com/user-attachments/assets/21c9bed2-751c-463f-ad1b-ee17bab271f3)
 
-### Personas
+# Personas
 
 ## 1
 ![Untitled Diagram drawio](https://github.com/user-attachments/assets/5e7b4160-b904-49e4-b33a-9fd18d47d3b6)
+
 ## 2
 ![Third semester Industrial Engineer student](https://github.com/user-attachments/assets/ba9459da-b385-427c-90d2-eb9eb10bdb0e)
 Link: https://www.canva.com/design/DAGecjIJlbM/eQHawt-p-f_LfAOq-zhHvg/edit?utm_content=DAGecjIJlbM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
-
 
 ## 3
 
