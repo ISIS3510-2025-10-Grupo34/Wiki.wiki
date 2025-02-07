@@ -12,9 +12,13 @@ To tackle these issues, we conducted a brainstorming session to explore potentia
 
 ### Decision Process
 
-## Coloring by difficult from green (easy to implement and fundamental) to red (hard to implement but nice to have)
+## Coloring by difficult
 
-<img width="959" alt="image" src="https://github.com/user-attachments/assets/2c27a88d-7007-43b7-844e-6c8e568aa7ab" />
+After presenting all the ideas we gathered (diverging), we began evaluating each one to assess its level of complexity (converging). We discussed which ideas were more challenging to implement and which were more feasible. Additionally, we explored potential combinations of ideas and identified any duplicates to eliminate.
+
+The outcome of this process is represented in the following image, where ideas are color-coded: green for the easiest to implement, yellow for those of medium difficulty, and red for the most challenging.
+
+![image](https://github.com/user-attachments/assets/297bc944-260f-4d46-9b95-70d3ba51ed79)
 
 ## Sorting by categories
 
