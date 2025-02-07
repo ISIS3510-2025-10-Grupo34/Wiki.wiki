@@ -6,7 +6,7 @@ Based on the insights gathered from the interviews for the tutors app we conduct
 - Specific tutors for university, course and professor.
 - Easy bookings.
 
-To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application, divided in diferent phases:
+To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application. Each member of the group could propose any number of ideas they had. We put all these ideas in a canvas
 
 ## Brainstorming
 
