@@ -1,5 +1,27 @@
 ### Brainstorming Process
 
+Based on the insights gathered from the interviews for the tutors app we conducted (those interviews can be seen in the section MS2), we identified some key challenges that are relevant and feasible to address:
+
+- Personalized tutoring sessions.
+- Specific tutors for university, course and professor.
+- Easy bookings.
+
+To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application, divided in diferent phases:
+
+## Brainstorming
+
+<img width="967" alt="image" src="https://github.com/user-attachments/assets/fba02f55-07ef-4778-baa4-5ce46ef0a616" />
+
+## Coloring by difficult from green (easy to implement and fundamental) to red (hard to implement but nice to have)
+
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/2c27a88d-7007-43b7-844e-6c8e568aa7ab" />
+
+## Sorting by categories
+
+<img width="971" alt="image" src="https://github.com/user-attachments/assets/29011e4f-a0a0-4bcf-97af-352697496f6f" />
+
+Green is we are going to focus first.
+
 ### Decision Process
 
 ### Empathy Maps
