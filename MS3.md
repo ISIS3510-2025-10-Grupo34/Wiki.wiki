@@ -1,3 +1,7 @@
+### Brainstorming Process
+
+### Decision Process
+
 ### Empathy Maps
 
 ## 1
