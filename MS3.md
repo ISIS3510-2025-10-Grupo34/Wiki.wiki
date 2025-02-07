@@ -6,11 +6,11 @@ Based on the insights gathered from the interviews for the tutors app we conduct
 - Specific tutors for university, course and professor.
 - Easy bookings.
 
-To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application. Each member of the group could propose any number of ideas they had. We put all these ideas in a canvas
-
-## Brainstorming
+To tackle these issues, we conducted a brainstorming session to explore potential solutions through a mobile application. Each member of the group could propose any number of ideas they had. Every idea counts and have value, so we put all these ideas in the next canvas.
 
 <img width="967" alt="image" src="https://github.com/user-attachments/assets/fba02f55-07ef-4778-baa4-5ce46ef0a616" />
+
+### Decision Process
 
 ## Coloring by difficult from green (easy to implement and fundamental) to red (hard to implement but nice to have)
 
@@ -21,8 +21,6 @@ To tackle these issues, we conducted a brainstorming session to explore potentia
 <img width="971" alt="image" src="https://github.com/user-attachments/assets/29011e4f-a0a0-4bcf-97af-352697496f6f" />
 
 Green is we are going to focus first.
-
-### Decision Process
 
 ### Empathy Maps
 
