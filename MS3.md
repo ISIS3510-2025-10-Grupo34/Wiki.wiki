@@ -22,9 +22,9 @@ The outcome of this process is represented in the following image, where ideas a
 
 ## Sorting by categories
 
-Once the ideas were selected and color-coded, we categorized them into the four groups discussed in class: Rational, Darling, Most to Delight, and Longshot. The ideas marked in green are the ones we will prioritize and focus on first.
-
 <img width="971" alt="image" src="https://github.com/user-attachments/assets/29011e4f-a0a0-4bcf-97af-352697496f6f" />
+
+Green is we are going to focus first.
 
 ### Empathy Maps
 
@@ -45,10 +45,13 @@ Link: [Empathy map Template_2025-02-07_17-00-17.pdf](https://github.com/user-att
 ![image](https://github.com/user-attachments/assets/8f5cd927-1171-44cf-8ac3-143f40f5cd7e)
 
 ## 4
+![image](https://github.com/user-attachments/assets/e3751f49-95cb-4ff8-8154-e4b4dca58179)
 
 ## 5
+![image](https://github.com/user-attachments/assets/e87db05a-4227-43a7-98d0-4faace3989fc)
 
 ## 6
+![image](https://github.com/user-attachments/assets/21c9bed2-751c-463f-ad1b-ee17bab271f3)
 
 ### Personas
 
