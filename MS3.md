@@ -58,5 +58,6 @@ Link: [Empathy map Template_2025-02-07_17-00-17.pdf](https://github.com/user-att
 ## 1
 ![Untitled Diagram drawio](https://github.com/user-attachments/assets/5e7b4160-b904-49e4-b33a-9fd18d47d3b6)
 ## 2
+![image](https://github.com/user-attachments/assets/745d29c1-686d-4fbc-bdfb-c9580e91eac3)
 
 ## 3
