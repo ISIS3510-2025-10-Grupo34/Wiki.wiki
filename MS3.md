@@ -139,8 +139,8 @@ Link: https://app.mural.co/t/moviles3645/m/moviles3645/1738758036205/a167de95288
 Link: [Empathy map Template_2025-02-07_17-00-17.pdf](https://github.com/user-attachments/files/18709853/Empathy.map.Template_2025-02-07_17-00-17.pdf)
 
 ## 3
-The perspective user in this empathy map is a successful student who has the knowledge needed to be a good tutor but doesn't have the social skills to approach struggling students, promote their tutoring or develop a network to do so.
-![image](https://github.com/user-attachments/assets/8f5cd927-1171-44cf-8ac3-143f40f5cd7e)
+
+![image](https://github.com/user-attachments/assets/3167a677-694e-4cdd-bf9b-496262f26a36)
 
 ## 4
 ![image](https://github.com/user-attachments/assets/e3751f49-95cb-4ff8-8154-e4b4dca58179)
