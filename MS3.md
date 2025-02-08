@@ -24,7 +24,7 @@ The outcome of this process is represented in the following image, where ideas a
 
 <img width="971" alt="image" src="https://github.com/user-attachments/assets/29011e4f-a0a0-4bcf-97af-352697496f6f" />
 
-Green is we are going to focus first.
+Green are which we are going to focus first.
 
 # Empathy Maps
 
