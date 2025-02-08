@@ -143,7 +143,7 @@ Link: [Empathy map Template_2025-02-07_17-00-17.pdf](https://github.com/user-att
 ![image](https://github.com/user-attachments/assets/3167a677-694e-4cdd-bf9b-496262f26a36)
 
 ## 4
-![image](https://github.com/user-attachments/assets/e3751f49-95cb-4ff8-8154-e4b4dca58179)
+<img width="1266" alt="image" src="https://github.com/user-attachments/assets/8bdd9024-a08e-43bb-9f65-03838c5d3c17" />
 
 ## 5
 ![E Map](https://github.com/user-attachments/assets/beccf1d0-e585-4b98-8d79-6e91d56adee3)
