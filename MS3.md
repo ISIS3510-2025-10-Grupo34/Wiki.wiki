@@ -46,19 +46,17 @@ From our research artifacts (empathy maps and personas of both students and tuto
 - **Feedback Loop:**  
   Both tutors and students value a rating system that ensures quality and builds trust.
 
----
-
-## 2. The P.A.S.list
+## 2. The P.A.S list
 
 ### Problems (P)
 
 **User Main Needs & Pain Points:**
 - **Scheduling Challenges:**  
-  Students struggle to book tutoring sessions that fit their busy timetables.
+  Students struggle to book tutoring sessions that fit their time.
 - **Mismatch in Tutoring Style:**  
   There is a gap between how students learn best and the tutoring methods available.
 - **Lack of Detailed Tutor Information:**  
-  Current systems do not offer sufficient insight into tutors’ qualifications, teaching style, or subject-specific expertise.
+  Current systems do not offer sufficient insight into tutor qualifications, teaching style, or subject-specific expertise.
 - **Inadequate Filtering Options:**  
   Users cannot easily narrow down tutors based on specific courses or professors, which is essential for subject-specific help.
 - **Trust & Transparency Issues:**  
@@ -70,7 +68,7 @@ From our research artifacts (empathy maps and personas of both students and tuto
 - **Word-of-Mouth & Informal Channels:**  
   Students rely on personal recommendations, email chains, or WhatsApp groups to learn about tutoring options.
 - **University-Provided Sessions:**  
-  Institutions like the “Pentágona” offer tutoring, but these are limited by fixed hours and often lack personalized approaches.
+  Institutions like the “Pentágono” offer tutoring, but these are limited by fixed hours and often lack personalized approaches.
 - **External Tutoring Options:**  
   These are often inflexible (e.g., sessions scheduled too early or too late) and use a one-size-fits-all approach that doesn’t address individual learning styles.
 
@@ -83,7 +81,6 @@ From our research artifacts (empathy maps and personas of both students and tuto
 
 **Our Value Proposition:**
 
-**TuTutor – A Dedicated Scheduling App:**
 - **Scheduling Flexibility:**  
   An app that allows students to book appointments based on real-time availability.
 - **Learning Style Selection:**  
@@ -92,29 +89,27 @@ From our research artifacts (empathy maps and personas of both students and tuto
   Tutors’ profiles display education, subject-specific grades, work experience, and more—helping students make informed decisions.
 - **Robust Filtering Options:**  
   Users can filter tutors by university courses and even by professor, making it easier to find someone who understands the specific curriculum.
-- **Two-Way Ratings:**  
-  A system where both tutors and students rate each other, creating a transparent feedback loop that improves quality over time.
+- **Tutor Ratings:**  
+  A system where students can rate tutors, creating a transparent feedback that improves quality over time.
 
-**How Much Better Is Our Solution?**
+**How is this a solution?**
 - It directly addresses the scheduling and personalization gaps that students currently face.
 - It improves trust by providing detailed tutor profiles and ratings.
 - It allows for a match not only by subject matter but by learning style, which is a unique angle compared to the informal methods students use today.
 
----
-
-## 3. Divergence and Convergence Strategy
+## 3. Divergence and Convergence Strategy Description
 
 ### Divergence: Generating Ideas
 
 **Brainstorming Phase:**
 - We started by gathering all possible ideas—even those that seemed disruptive—about how to improve the tutoring process.
-- Ideas ranged from a simple booking calendar to an advanced system integrating AI to match learning styles with tutor expertise.
-- We considered additional features such as virtual whiteboards, chatbots for quick questions, and even integration with university calendars.
+- Ranged ideas.
+- We considered additional features such that may be complicated to implement at first instance.
 
-### Convergence: Narrowing Down to the MVP
+### Convergence: the MVP
 
 **Filtering the Ideas:**
-- We reviewed our empathy maps and personas to identify which features directly addressed the users’ most pressing problems.
+- We reviewed our empathy maps and personas to identify which features directly addressed the users most pressing problems.
 - We eliminated ideas that, while interesting, were not critical for solving the main pain points or that would overcomplicate the initial launch.
 
 **Final MVP Feature Set:**
@@ -128,7 +123,6 @@ From our research artifacts (empathy maps and personas of both students and tuto
   Allowing students to search by university courses and professor.
 - **Rating System:**  
   A mutual rating system that builds trust and quality assurance.
-
 
 # Empathy Maps
 
