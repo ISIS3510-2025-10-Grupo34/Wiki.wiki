@@ -69,3 +69,7 @@ Link: https://www.canva.com/design/DAGecjIJlbM/eQHawt-p-f_LfAOq-zhHvg/edit?utm_c
 ## 3
 
 ![persona](https://github.com/user-attachments/assets/5cfc84bb-c15b-4fd7-9b9e-536173e21b32)
+
+# Description of the solution
+
+To solve the tutoring problem, our platform will provide a structured and efficient way for students to connect with qualified tutors. The app will allow students to schedule appointments with tutors at their convenience, ensuring flexible and accessible academic support. To enhance the learning experience, students can indicate their preferred learning style, such as visual aids, guided exercises, or examples, allowing tutors to tailor their sessions accordingly. The platform will also include a tutor filtering system based on university courses and professors, ensuring that students find tutors with expertise in their specific subjects. Each tutor will have a detailed profile displaying relevant information such as their education, subject proficiency, and work experience. To build trust and accountability, students will be able to post reviews and ratings for tutors, helping others make informed decisions. By integrating these features, the platform will create a seamless, transparent, and effective peer tutoring experience for university students.
