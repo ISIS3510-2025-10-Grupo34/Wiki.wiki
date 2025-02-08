@@ -10,9 +10,7 @@ To tackle these issues, we conducted a brainstorming session to explore potentia
 
 <img width="967" alt="image" src="https://github.com/user-attachments/assets/fba02f55-07ef-4778-baa4-5ce46ef0a616" />
 
-## Decision Process
-
-### Coloring by difficult
+## Coloring by difficult
 
 After presenting all the ideas we gathered (diverging), we began evaluating each one to assess its level of complexity (converging). We discussed which ideas were more challenging to implement and which were more feasible. Additionally, we explored potential combinations of ideas and identified any duplicates to eliminate.
 
@@ -20,11 +18,117 @@ The outcome of this process is represented in the following image, where ideas a
 
 ![image](https://github.com/user-attachments/assets/297bc944-260f-4d46-9b95-70d3ba51ed79)
 
-### Sorting by categories
+## Sorting by categories
 
 <img width="971" alt="image" src="https://github.com/user-attachments/assets/29011e4f-a0a0-4bcf-97af-352697496f6f" />
 
 Green are which we are going to focus first.
+
+# Decision Process
+
+## 1. Analyzing the Empathy Maps and User Personas
+
+From our research artifacts (empathy maps and personas of both students and tutors), we gathered key insights such as:
+
+### Students’ Needs:
+- **Personalized Help:**  
+  Many students, like Nataly, struggle with abstract subjects (e.g., Linear Algebra) and are frustrated by large, impersonal group sessions.
+- **Flexible Scheduling:**  
+  Students have limited time between classes and often miss out on tutoring sessions due to rigid schedules.
+- **Transparency & Trust:**  
+  Users want detailed tutor information (qualifications, experience, subject grades) and the ability to filter tutors by relevant criteria (university course, professor) to ensure a good match.
+- **Learning Style Preferences:**  
+  Some students desire tutors who can adapt to their preferred learning styles (visual aids, examples, guided exercises).
+
+### Tutors’ Needs and Pain Points:
+- **Preparation and Quality:**  
+  Tutors, need to know students requirements in advance so they can prepare effectively.
+- **Feedback Loop:**  
+  Both tutors and students value a rating system that ensures quality and builds trust.
+
+---
+
+## 2. The P.A.S.list
+
+### Problems (P)
+
+**User Main Needs & Pain Points:**
+- **Scheduling Challenges:**  
+  Students struggle to book tutoring sessions that fit their busy timetables.
+- **Mismatch in Tutoring Style:**  
+  There is a gap between how students learn best and the tutoring methods available.
+- **Lack of Detailed Tutor Information:**  
+  Current systems do not offer sufficient insight into tutors’ qualifications, teaching style, or subject-specific expertise.
+- **Inadequate Filtering Options:**  
+  Users cannot easily narrow down tutors based on specific courses or professors, which is essential for subject-specific help.
+- **Trust & Transparency Issues:**  
+  Without proper ratings or reviews, it’s hard to judge the quality of tutoring sessions.
+
+### Alternatives (A)
+
+**Current Workarounds:**
+- **Word-of-Mouth & Informal Channels:**  
+  Students rely on personal recommendations, email chains, or WhatsApp groups to learn about tutoring options.
+- **University-Provided Sessions:**  
+  Institutions like the “Pentágona” offer tutoring, but these are limited by fixed hours and often lack personalized approaches.
+- **External Tutoring Options:**  
+  These are often inflexible (e.g., sessions scheduled too early or too late) and use a one-size-fits-all approach that doesn’t address individual learning styles.
+
+**Tasks They Are Trying to Accomplish:**
+- Find a tutor who can help them understand challenging subjects.
+- Schedule sessions without disrupting their academic schedule.
+- Ensure that the tutor’s teaching style matches their learning preferences.
+
+### Solutions (S)
+
+**Our Value Proposition:**
+
+**TuTutor – A Dedicated Scheduling App:**
+- **Scheduling Flexibility:**  
+  An app that allows students to book appointments based on real-time availability.
+- **Learning Style Selection:**  
+  Students can indicate whether they prefer visual explanations, worked examples, or guided exercises, ensuring the match is tailored.
+- **Detailed Tutor Profiles:**  
+  Tutors’ profiles display education, subject-specific grades, work experience, and more—helping students make informed decisions.
+- **Robust Filtering Options:**  
+  Users can filter tutors by university courses and even by professor, making it easier to find someone who understands the specific curriculum.
+- **Two-Way Ratings:**  
+  A system where both tutors and students rate each other, creating a transparent feedback loop that improves quality over time.
+
+**How Much Better Is Our Solution?**
+- It directly addresses the scheduling and personalization gaps that students currently face.
+- It improves trust by providing detailed tutor profiles and ratings.
+- It allows for a match not only by subject matter but by learning style, which is a unique angle compared to the informal methods students use today.
+
+---
+
+## 3. Divergence and Convergence Strategy
+
+### Divergence: Generating Ideas
+
+**Brainstorming Phase:**
+- We started by gathering all possible ideas—even those that seemed disruptive—about how to improve the tutoring process.
+- Ideas ranged from a simple booking calendar to an advanced system integrating AI to match learning styles with tutor expertise.
+- We considered additional features such as virtual whiteboards, chatbots for quick questions, and even integration with university calendars.
+
+### Convergence: Narrowing Down to the MVP
+
+**Filtering the Ideas:**
+- We reviewed our empathy maps and personas to identify which features directly addressed the users’ most pressing problems.
+- We eliminated ideas that, while interesting, were not critical for solving the main pain points or that would overcomplicate the initial launch.
+
+**Final MVP Feature Set:**
+- **TuTutor Scheduling:**  
+  At its core, the app must allow students to book tutoring sessions easily.
+- **Preferred Learning Style Selection:**  
+  Including this option ensures that the tutor’s approach matches the student’s needs.
+- **Comprehensive Tutor Profiles:**  
+  Showing education, subject grades, work experience, etc.
+- **Filtering Capabilities:**  
+  Allowing students to search by university courses and professor.
+- **Rating System:**  
+  A mutual rating system that builds trust and quality assurance.
+
 
 # Empathy Maps
 
