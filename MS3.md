@@ -50,11 +50,12 @@ Link: [Empathy map Template_2025-02-07_17-00-17.pdf](https://github.com/user-att
 ## 5
 ![E Map](https://github.com/user-attachments/assets/beccf1d0-e585-4b98-8d79-6e91d56adee3)
 
+Link: https://www.canva.com/design/DAGeeBPAJ9s/TA2v8OpwNoUAdKr0yE2lTg/edit?utm_content=DAGeeBPAJ9s&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 Sofia is a college student who struggles with understanding lessons in a traditional classroom setting. She finds it difficult to grasp concepts the way they are explained by her teacher, leading to frustration, stress, and fear of failing. Despite her motivation to succeed, she faces challenges with focus, study techniques, and external pressure.
 ## 6
 ![image](https://github.com/user-attachments/assets/21c9bed2-751c-463f-ad1b-ee17bab271f3)
-Empathy map with the template used in class
+Empathy map with the template used in class - EXTRA
 
 # Personas
 
