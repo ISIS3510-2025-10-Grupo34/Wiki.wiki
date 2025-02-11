@@ -1,3 +1,8 @@
+### Analytics Persona
+
+![AnalyticsPersona](https://github.com/user-attachments/assets/b8f93967-c6c7-4c46-a742-7512b3823e5c)
+
+
 ### PAS List
 #### #1
 Problem: A student doesn't understand the topics in class and is getting behind their classmates.
