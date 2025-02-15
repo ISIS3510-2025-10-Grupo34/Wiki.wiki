@@ -15,6 +15,8 @@ We are TutorApp, and we are developing a platform to connect students with quali
 ![image](https://github.com/user-attachments/assets/c027018a-832a-4e57-9886-d834a9cdadca)
 ![image](https://github.com/user-attachments/assets/77f2bad8-7d8b-4bef-b552-3201e6e1eea9)
 
+Link: https://www.canva.com/design/DAGeujA9P5g/ekHH-VHMhKUQcmXX6TCUZA/edit?utm_content=DAGeujA9P5g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 ### Context canvas
 ![Context Canvas drawio (1)](https://github.com/user-attachments/assets/3579fd65-a83b-45ad-a428-72b79c3c35f2)
 
