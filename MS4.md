@@ -12,6 +12,7 @@ We are TutorApp, and we are developing a platform to connect students with quali
 
 
 ### PAS List
+![Bussiness Questions](https://github.com/user-attachments/assets/c4789f8a-f4bc-471b-a6c3-8c6b74ed75cc)
 
 ### Context canvas
 ![Context Canvas drawio](https://github.com/user-attachments/assets/bf812a03-3727-4405-8442-3110c64dde1c)
