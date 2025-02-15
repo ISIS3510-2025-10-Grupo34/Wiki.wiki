@@ -24,7 +24,7 @@ Link: https://drive.google.com/file/d/1PuSLfKp9j1o46TWZbUNJtI5BhRh6LzIM/view?usp
 
 ### Business Questions
 
-![image](https://github.com/user-attachments/assets/f1f50f44-5ddc-4eec-8138-5693a35e7d69)
+![image](https://github.com/user-attachments/assets/cf980556-9118-4c5c-a0ca-ad632d6a03e7)
 
 ### VD Map
 
