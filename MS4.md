@@ -15,6 +15,7 @@ We are TutorApp, and we are developing a platform to connect students with quali
 
 ### Context canvas
 ![Context Canvas drawio](https://github.com/user-attachments/assets/bf812a03-3727-4405-8442-3110c64dde1c)
+Link: https://drive.google.com/file/d/1PuSLfKp9j1o46TWZbUNJtI5BhRh6LzIM/view?usp=sharing
 
 ### Business Questions
 
