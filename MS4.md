@@ -1,22 +1,24 @@
+### Problem
+
+Finding reliable tutors who match students' learning styles and needs can be challenging. Students often struggle with understanding complex topics due to ineffective explanations, lack of structured guidance, and difficulties in accessing qualified tutors. On the other hand, tutors face challenges in reaching students, managing sessions, and ensuring steady income.
+
+### Solution
+
+We are TutorApp, and we are developing a platform to connect students with qualified tutors in an efficient and structured way. Our focus is on students struggling with academic subjects and tutors looking for flexible income opportunities. Our purpose is to provide an intuitive, effective, and reliable tutoring solution that improves students' learning experiences while helping tutors manage their sessions and grow professionally.
+
 ### Analytics Persona
 
 ![AnalyticsPersona](https://github.com/user-attachments/assets/b8f93967-c6c7-4c46-a742-7512b3823e5c)
 
 
 ### PAS List
-#### #1
-Problem: A student doesn't understand the topics in class and is getting behind their classmates.
 
-Alternative: They go to YouTube and watch videos hoping they understand better with them.
+### Context canvas
 
-Solution: They go to a tutoring session with a more senior classmate who can personalize the material for their needs.
+### Business Questions
 
-***
+![image](https://github.com/user-attachments/assets/f1f50f44-5ddc-4eec-8138-5693a35e7d69)
 
-#### #2
+### VD Map
 
-Problem: Student wants to help other classmates by doing tutoring sessions but doesn't know how to begin.
-
-Alternative: He starts going to classmates and asking them 1 by one if the want tutoring.
-
-Solution: He posts and offering in a application that students looking for tutoring use.
+![VD map drawio (1)](https://github.com/user-attachments/assets/29c22130-4096-4890-9489-8dc1a1322bea)
