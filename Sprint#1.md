@@ -33,6 +33,18 @@ Link: https://drive.google.com/file/d/1PuSLfKp9j1o46TWZbUNJtI5BhRh6LzIM/view?usp
 # 4
 
 ### Personas
+Prospective personas 
+
+## 1
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/5e7b4160-b904-49e4-b33a-9fd18d47d3b6)
+
+## 2
+![Third semester Industrial Engineer student](https://github.com/user-attachments/assets/ba9459da-b385-427c-90d2-eb9eb10bdb0e)
+Link: https://www.canva.com/design/DAGecjIJlbM/eQHawt-p-f_LfAOq-zhHvg/edit?utm_content=DAGecjIJlbM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+## 3
+
+![persona](https://github.com/user-attachments/assets/5cfc84bb-c15b-4fd7-9b9e-536173e21b32)
 
 Analytics persona 
 ![AnalyticsPersona](https://github.com/user-attachments/assets/b8f93967-c6c7-4c46-a742-7512b3823e5c)
@@ -41,7 +53,18 @@ Analytics persona
 
 ### Empathy Maps
 
-# 6
+
+![image](https://github.com/user-attachments/assets/86bd36d8-a19b-4518-bc84-b6fa2202fdaf)
+
+Link: https://app.mural.co/t/moviles3645/m/moviles3645/1738758036205/a167de95288eade474070fdfd8356ce56a19905c?sender=uf93a692bc018a34aff2a5621
+
+![image](https://github.com/user-attachments/assets/47f962ac-15c4-44b2-90ee-ee4e263e7964)
+
+Link: [empathy map.pdf](https://github.com/user-attachments/files/18716651/empathy.map.pdf)
+
+![image](https://github.com/user-attachments/assets/3167a677-694e-4cdd-bf9b-496262f26a36)
+
+<img width="1266" alt="image" src="https://github.com/user-attachments/assets/8bdd9024-a08e-43bb-9f65-03838c5d3c17" />
 
 ### Business Questions
 
