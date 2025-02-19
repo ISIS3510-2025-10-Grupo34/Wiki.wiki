@@ -45,6 +45,9 @@ Analytics persona
 
 ### Business Questions
 
+![image](https://github.com/user-attachments/assets/cf980556-9118-4c5c-a0ca-ad632d6a03e7)
+
+
 # 7
 
 ### VD Map
