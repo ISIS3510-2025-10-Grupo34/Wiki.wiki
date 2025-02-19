@@ -2,23 +2,40 @@
 
 ### Problem
 
+Finding reliable tutors who match students' learning styles and needs can be challenging. Students often struggle with understanding complex topics due to ineffective explanations, lack of structured guidance, and difficulties in accessing qualified tutors. On the other hand, tutors face challenges in reaching students, managing sessions, and ensuring steady income.
+
 ### Solution
+
+We are TutorApp, and we are developing a platform to connect students with qualified tutors in an efficient and structured way. Our focus is on students struggling with academic subjects and tutors looking for flexible income opportunities. Our purpose is to provide an intuitive, effective, and reliable tutoring solution that improves students' learning experiences while helping tutors manage their sessions and grow professionally.
 
 ### Revenue Model
 
+The tutoring app generates revenue through a 10% commission on each tutoring session and advertising placements. The platform retains 10% of the session fee, while tutors receive the remaining 90%. Additionally, targeted ads are displayed within the app, generating income through Cost Per Click (CPC) and Cost Per Impression (CPM) models.
+
 ### Value Proposal
 
+The tutoring app offers a personalized and accessible learning experience by connecting students with qualified tutors through an intuitive platform. Users can filter tutors by university, subject, and availability, ensuring they find the right match for their academic needs. The app provides a seamless booking and payment system, making it easy for students to schedule sessions and for tutors to manage their workload.
 # 2
 
 ### PAS
+![image](https://github.com/user-attachments/assets/c027018a-832a-4e57-9886-d834a9cdadca)
+![image](https://github.com/user-attachments/assets/77f2bad8-7d8b-4bef-b552-3201e6e1eea9)
+
+Link: https://www.canva.com/design/DAGeujA9P5g/ekHH-VHMhKUQcmXX6TCUZA/edit?utm_content=DAGeujA9P5g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 # 3
 
 ### Context Canvas
+![Context Canvas drawio (1)](https://github.com/user-attachments/assets/3579fd65-a83b-45ad-a428-72b79c3c35f2)
+
+Link: https://drive.google.com/file/d/1PuSLfKp9j1o46TWZbUNJtI5BhRh6LzIM/view?usp=sharing
 
 # 4
 
 ### Personas
+
+Analytics persona 
+![AnalyticsPersona](https://github.com/user-attachments/assets/b8f93967-c6c7-4c46-a742-7512b3823e5c)
 
 # 5
 
@@ -31,6 +48,8 @@
 # 7
 
 ### VD Map
+
+![VD map drawio (1)](https://github.com/user-attachments/assets/29c22130-4096-4890-9489-8dc1a1322bea)
 
 # 8
 
