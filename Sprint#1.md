@@ -85,4 +85,6 @@ Link: [empathy map.pdf](https://github.com/user-attachments/files/18716651/empat
 
 ### Quality Scenarios
 
- 
+### Ethical video
+
+https://youtu.be/SiTJxU-WH88
