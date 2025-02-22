@@ -75,7 +75,7 @@ Link: [empathy map.pdf](https://github.com/user-attachments/files/18716651/empat
 
 ### VD Map
 
-![VD map drawio (1)](https://github.com/user-attachments/assets/29c22130-4096-4890-9489-8dc1a1322bea)
+![VDmap_Final](https://github.com/user-attachments/assets/546822f1-35f5-49a8-9c22-787ee97f5922)
 
 # 8
 
