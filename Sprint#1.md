@@ -64,7 +64,7 @@ Link: [empathy map.pdf](https://github.com/user-attachments/files/18716651/empat
 
 ![image](https://github.com/user-attachments/assets/3167a677-694e-4cdd-bf9b-496262f26a36)
 
-<img width="1266" alt="image" src="https://github.com/user-attachments/assets/8bdd9024-a08e-43bb-9f65-03838c5d3c17" />
+<img width="527" alt="image" src="https://github.com/user-attachments/assets/9f8f3076-c820-4725-a73a-6af169401bf8" />
 
 ### Business Questions
 
