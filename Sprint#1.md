@@ -81,9 +81,13 @@ Link: [empathy map.pdf](https://github.com/user-attachments/files/18716651/empat
 
 ### Functional Scenarios
 
+<img width="1460" alt="image" src="https://github.com/user-attachments/assets/fcca5791-1900-42f5-b5a4-e127ac94d8ff" />
+
 # 9
 
 ### Quality Scenarios
+
+![Xnip2025-02-22_21-32-41](https://github.com/user-attachments/assets/9fcd6dd3-153a-4fd9-99f7-c520e340c7ee)
 
 # Ethical video
 
