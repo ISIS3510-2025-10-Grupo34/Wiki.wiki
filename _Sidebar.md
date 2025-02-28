@@ -4,5 +4,6 @@
     * [[MS3]]
     * [[MS4]]
   * [[Sprint#2]]
+    * [[MS6]]
   * [[Sprint#3]]
   * [[Sprint#4]]
