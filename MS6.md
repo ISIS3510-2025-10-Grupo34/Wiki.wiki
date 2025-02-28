@@ -12,5 +12,5 @@ The secondary color is #29339B another hue of blue and reinforces the themes of 
 
 The tertiary color is #747578 a grey, it helps giving contrast between the components without standing out too much, a subjugated color to keep the focus on the blues.
 
-Finally the background and foreground colors black #000000 and white #FFFFFF. This colors have a extensive contrast to make them easy to differentiate and therefore easy to read.
+Finally the background and foreground colors black #000000 and white #FFFFFF. These colors have a extensive contrast to make them easy to differentiate and therefore easy to read.
 
