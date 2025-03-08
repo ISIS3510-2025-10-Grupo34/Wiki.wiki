@@ -14,3 +14,16 @@ The tertiary color is #747578 a grey, it helps giving contrast between the compo
 
 Finally the background and foreground colors black #000000 and white #FFFFFF. These colors have a extensive contrast to make them easy to differentiate and therefore easy to read.
 
+## Fonts
+
+![image](https://github.com/user-attachments/assets/26b5c184-6542-4f47-964d-3862a596c566)
+
+## Icons
+
+<img width="968" alt="image" src="https://github.com/user-attachments/assets/954498cb-7c77-43e5-9c47-baa9100b1f2c" />
+
+## Design system
+
+Design system.pdf
+
+
