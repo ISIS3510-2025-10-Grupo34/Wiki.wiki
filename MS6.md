@@ -24,6 +24,7 @@ Finally the background and foreground colors black #000000 and white #FFFFFF. Th
 
 ## Design system
 
-Design system.pdf
+[Design system.pdf](https://github.com/user-attachments/files/19141393/Design.system_compressed.pdf)
+
 
 
