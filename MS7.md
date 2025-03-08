@@ -21,8 +21,6 @@ By integrating these smart and CAS features, the platform delivers a highly pers
 > [!NOTE]
 > Remember our [design system](https://github.com/ISIS3510-2025-10-Grupo34/Wiki/wiki/MS6).
 
-## Mockups
-
 > [!NOTE]
 > We have three different flows you must go through if want to test all planed features for sprint 2.
 
