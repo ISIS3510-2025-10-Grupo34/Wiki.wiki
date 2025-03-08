@@ -16,6 +16,42 @@ The learning style preference feature allows students to specify their preferred
 
 By integrating these smart and CAS features, the platform delivers a highly personalized, secure, and user-friendly experience that maximizes value for both tutors and students.
 
+# Mockups
+
+> [!NOTE]
+> Remember our [design system](https://github.com/ISIS3510-2025-10-Grupo34/Wiki/wiki/MS6).
+
+## Mockups
+
+> [!NOTE]
+> We have three different flows you must go through if want to test all planed features for sprint 2.
+
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/32d65b67-6a8f-4d6b-a63b-33a0c92a5a49" />
+
+**Navigable mockups:** https://www.figma.com/proto/dTwbkygoGQvyWmvU4PJLOJ/Prototype?page-id=1335%3A24734&node-id=1335-25072&p=f&viewport=424%2C96%2C0.63&t=YCJxiMU5ysRaS6c5-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1335%3A25072&show-proto-sidebar=1
+
+> [!IMPORTANT]  
+> Mockups are limited to the planned features for sprint 2.
+
+List of features:
+- Registration and login (authentication).
+- ID photo to verify university of the person (use of a sensor).
+- Allow students to show their preferred learning styles.
+- Organize by top rated tutors (type 2 question).
+- Beacon: Tutor sends notification of their location to users for tutoring (context aware).
+- Price recommendation to tutor for charging (smart feature).
+- Tutor suggestions based on semester and career (smart feature).
+- Connection with our backend services (external services).
+- Upload tutor reviews.
+- Tutor profile.
+- Create the subject for which the tutor is tutoring.
+- Student profile.
+- Tutoring filters by university, career and teacher.
+
+**Static mockups:**
+
+[Mockups.pdf](https://github.com/user-attachments/files/19141545/Mockups.pdf)
+
 
 
 
