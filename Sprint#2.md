@@ -24,5 +24,5 @@
 * **Fetch Reviews from Backend:** Retrieve tutor reviews from an external service.
 * **Submit Tutor Reviews:** Allow students to submit reviews for tutors (external service).
 ### Advanced Features & Context Awareness
-* **Beacon Feature:** Tutors can send their location notifications to students (context-aware).
+* **Location Feature:** Tutors can send notifications to students based on their nearest university location (context-aware).
 * **ID Verification via Photo0**: Users must upload a university ID photo during registration (uses device sensors).
