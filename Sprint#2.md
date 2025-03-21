@@ -11,7 +11,7 @@
 ### User Authentication & Profiles
 * **User Authentication**: Registration and login.
 * **Student Profile:** Name, photo, university, and preferred learning style (set during account creation).
-* **Tutor Profile**: Name, photo, university, ratings, reviews, areas of expertise, subjects they tutor, and a WhatsApp contact link.
+* **Tutor Profile**: Name, photo, university, ratings, reviews, areas of expertise, subjects they tutor, and a WhatsApp contact.
 ### Tutor & Student Matching
 * **Learning Style Selection**: Students can specify their preferred learning styles (included in account creation).
 * **Tutor Recommendations:** Based on semester and major.
@@ -26,3 +26,23 @@
 ### Advanced Features & Context Awareness
 * **Location Feature:** Tutors can send notifications to students based on their nearest university location (context-aware).
 * **ID Verification via Photo0**: Users must upload a university ID photo during registration (uses device sensors).
+
+# Architecture: 
+![image](https://github.com/user-attachments/assets/9bb5cfec-b420-40ad-b849-e8566f526b16)
+
+# Used patterns:
+
+### MVC: 
+Even though some classes are named under the viedModel paradigm, in practice they actually act like controllers, the views know the controllers they are connected to since they actually  call them directly when a component of the view triggers a business flow that needs information from the backend or other external services. The views fully dedicate to the display of the components of the UI and the navegation between screens. Controllers handle interactions between the components of the UI and the data models, when a component needs external data it passes the information needed from the view to do a request to the controller, the controller then does the necesary transformations to the data to create a data transfer object (model object) and calls the instance of the ApiService who handles the specific network and restful logic needed to make a request and to receive the response of the request. The repsonse of a request is handled by the API srvice who also contacts the model to create model objects who are then passed to the controller, the controller handles the object and transform it to give it to the view so the view can react to the action that trigerred the flow. This Architectural pattern is very useful for responsabilitie separation that improves modificability and reduces code complexity.
+
+### DTO:
+ The models work effectivily as DTOs, they are objects that are abstractions of both request and response objects thaat can be sent or received by the system, they are created to abstract the JSON objects that are sent and received by the system so modules who dont handle infrastructure implemantions are protected from this.
+
+### Facade/API: 
+The intricate business logic is completely wrapped in a facade, specifically in an API REST interface that prevents changes in implemation to affect the consumer (Android app). The way it works is that it exposes endpoints that follow a data contract so that the consumers only know the information needed to perform an operation and the information that is going to be produced as a result of the operation.
+
+### Fabrics:
+### Singleton: 
+This pattern is used on the apiServie on the android apps, the way it works is that a single instance of the service exists on the whole program, this means every part of the system that uses the apiService uses the same object instead of creating a new one everytime is needed, this helps with memory and thread usage and that in our business case are sensitive resources, it also prevents inconsestencies that could be provoked by multiple objects handling network resources, and enforces consistent behavior
+### Compose: 
+Elements on the UI effectively work as the compose pattern, components are a set of elements of the UI that follow a heriarchy (multilevel parent-child relationships), the way it works is that child elemtns can only be accessed through their parent element to be modified, they also inherint their parents style charachteristics and behavior unless overiden on their declaration
