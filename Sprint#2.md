@@ -29,7 +29,14 @@
 
 # Architecture: 
 ![image](https://github.com/user-attachments/assets/9bb5cfec-b420-40ad-b849-e8566f526b16)
+# Analytics pipeline: 
+![image](https://github.com/user-attachments/assets/c0d550b0-60ae-4e73-9b06-4a26d181f22f)
 
+This analytics pipeline is designed to process and analyze data from a database containing information about Tutors, Students, Courses, and Reviews. The ETL (Extract, Transform, Load) process extracts data from different sources, cleans and structures it, and then loads it into a system suitable for analysis.
+
+Although the Tutor ID is stored in the Course and Review tables, they are not directly linked to the Tutor in this pipeline. This is intentional because if we want to analyze Course performance or Review scores (such as calculating an average rating), we can do so independently of the Tutor. This allows for greater flexibility in the analysis, enabling insights at different levels.
+
+Once the data is processed, the Analysis stage extracts meaningful insights. These insights are then used to generate Visualizations and Reports, helping stakeholders make informed decisions based on student performance, course quality, tutor effectiveness, and user feedback.
 # Used patterns:
 
 ### MVC: 
