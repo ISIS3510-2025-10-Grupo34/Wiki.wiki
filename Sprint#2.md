@@ -14,7 +14,6 @@
 * **Tutor Profile**: Name, photo, university, ratings, reviews, areas of expertise, subjects they tutor, and a WhatsApp contact.
 ### Tutor & Student Matching
 * **Learning Style Selection**: Students can specify their preferred learning styles (included in account creation).
-* **Tutor Recommendations:** Based on semester and major.
 * **Top-Rated Tutors Sorting:** Organize tutors by highest ratings (Type 2 question).
 * **Tutoring Filters:** Filter tutors by university, major, and professor.
 ### Tutoring Sessions & Pricing
