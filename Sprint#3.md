@@ -66,23 +66,18 @@ _Estrategia:_
 3. Cuando se recupere la red, sincronizar automáticamente en segundo plano.
 
 # Business Questions
-*What universities and subjects have the highest demand for tutoring services? (Type 4)
+* What universities and subjects have the highest demand for tutoring services? (Type 4)
 * Which screens in the app do students spend the most time on? (Type 4)
 * What's the subject with more subscriptions? (Type 2) 
 * How much time does it take for a user to create a profile? (Type 1-Type 3) 
 * How many users upload a profile picture? (Type 3)
 * Wich are the best rated tutors similar (course) to a tutor ? (Type 2) 
 
-
 ## Features
 Booking
-## BQ
-![image](https://github.com/user-attachments/assets/70051bb3-b302-4b3c-966b-5cc4350d204b)
-![image](https://github.com/user-attachments/assets/7f879558-490d-4ff4-8bd9-b4fd34fc7a97)
-![image](https://github.com/user-attachments/assets/d5bc52f4-6f2e-42bd-9bcf-c0d71a6cd4d7)
-![image](https://github.com/user-attachments/assets/b1c09d61-37ad-46f2-9dd2-9a2d95dd45e6)
-![image](https://github.com/user-attachments/assets/64249a5c-00cf-49bd-9462-9d97d5564f1a)
+
 ## Caching
 Keep User Logged In
+
 # Ethical video
 https://www.youtube.com/watch?v=YGRavQRhq0E
