@@ -1,69 +1,108 @@
 # Eventual conectivity scenarios
-**Register:** 
-_Escenario:_
-El usuario está registrándose, llena el formulario y hace clic en "Registrar", pero pierde la conexión justo antes de que se envíe la solicitud.
-_Estrategia:_
-1. Guardar localmente el formulario hasta que haya conexión.
-2. Intento automático de reenvío cuando se detecta red nuevamente.
-3. Feedback visual: "Guardando registro... Se enviará cuando haya conexión".
-4. Timeout + Retry backoff si hay reconexión intermitente.
+**Register:**
+
+_Scenario:_
+The user is registering, fills out the form and clicks "Register", but loses connection just before the request is sent.
+
+_Strategy:_
+* Save the form locally until a connection is available.
+* Automatically retry sending once the network is detected.
+* Visual feedback: "Saving registration... Will be sent when connected."
+* Timeout + Retry backoff in case of intermittent reconnection.
+
+_Justification:_
+Prevents data loss and improves user experience by preserving input and handling resubmission automatically. Visual feedback keeps the user informed, and smart retries avoid overloading the server during unstable connections.
 
 **Login**
-_Escenario:_
-El usuario trata de iniciar sesión sin conexión.
-_Estrategia:_
-1. Almacenar credenciales cifradas localmente (si el usuario ha iniciado sesión anteriormente).
-2. Permitir modo offline limitado con acceso solo a funciones previamente cargadas (como ver home screen).
-3. Mostrar un mensaje claro: “Sin conexión. Inicia sesión cuando recuperes la red”.
+
+_Scenario:_
+The user tries to log in without a connection.
+
+_Strategy:_
+* Store encrypted credentials locally (if the user has previously logged in).
+* Allow limited offline mode with access only to previously loaded features (such as viewing the home screen).
+* Show a clear message: “No connection. Please log in when the network is restored.”
+
+_Justification:_
+Enables limited offline functionality while maintaining security. Ensures a smoother experience for returning users and clearly communicates limitations caused by the lack of connectivity.
 
 **Home Page**
-_Escenario:_
-La app intenta cargar la información del usuario (tutorías próximas, mensajes, sugerencias) pero no hay conexión.
-_Estrategia:_
-1. Mostrar datos cacheados (última información cargada).
-2. Usar un componente de recarga pull-to-refresh para intentar nuevamente cuando haya red.
-3. Indicadores visuales tipo "sincronizando" o "conexión perdida".
+
+_Scenario:_
+The app tries to load user information (upcoming sessions, messages, suggestions), but there is no connection.
+
+_Strategy:_
+* Show cached data (last loaded information).
+* Use a pull-to-refresh component to retry when the network is back.
+* Visual indicators like "syncing" or "connection lost".
+
+_Justification:_
+Preserves a sense of continuity and avoids showing empty screens. Gives users the option to retry when desired and keeps them informed about the network state.
 
 **Send notification**
-_Escenario:_
-Un tutor trata de enviar una notificación a un estudiante, pero no hay conexión.
-Estrategia:
-1. Guardar la notificación en cola localmente.
-2. Implementar una cola de mensajes offline y enviar cuando se recupere la red.
-3. Mostrar "Tu notificación se enviará en cuanto se recupere la conexión".
 
-**Bookin a sesión**
-_Escenario:_
-Un estudiante intenta reservar una tutoría, pero se pierde conexión justo antes de confirmar.
-_Estrategia:_
-1. Bloquear el botón de confirmación si no hay red estable.
-2. Almacenar el intento en caché e intentar confirmar automáticamente luego (si el slot aún está disponible).
-3. Mostrar mensaje: "Intentando confirmar tu sesión...".
+_Scenario:_
+A tutor tries to send a notification to a student, but there is no connection.
 
-**Add tutoting sesión**
-_Escenario:_
-Un tutor agrega disponibilidad pero hay fallas de red.
-_Estrategia:_
-1. Guardar el cambio localmente y sincronizar luego.
-2. Marcar visualmente los slots como “pendientes de sincronización”.
-3. Mostrar advertencia suave: “Tus cambios se guardarán en cuanto estés en línea”.
+_Strategy:_
+* Save the notification in a local queue.
+* Implement an offline message queue and send it once the network is recovered.
+* Show: "Your notification will be sent once the connection is restored."
+
+_Justification:_
+Prevents loss of critical communications, enables tutors to continue working uninterrupted, and builds trust by confirming that the action will complete when possible.
+
+**Booking a session**
+
+_Scenario:_
+A student tries to book a tutoring session but loses connection just before confirming.
+
+_Strategy:_
+* Disable the confirm button if there is no stable connection.
+* Cache the booking attempt and retry automatically later (if the slot is still available).
+* Show message: "Attempting to confirm your session..."
+
+_Justification:_
+Avoids failed or duplicate bookings, improves user satisfaction by preserving the action, and handles retries smoothly in the background while keeping users informed.
+
+**Add tutoring session**
+
+_Scenario:_
+A tutor adds availability but there are network issues.
+
+_Strategy:_
+* Save the change locally and sync later.
+* Visually mark the slots as “pending synchronization”.
+* Show a gentle warning: “Your changes will be saved once you’re online.”
+
+_Justification:_
+Ensures no effort is lost due to network problems, and gives clear visual cues about the sync status. The soft warning keeps communication clear without interrupting the workflow.
 
 **Leave a review**
-_Escenario:_
-El estudiante deja una reseña justo al finalizar una sesión pero no hay red.
-_Estrategia:_
-1. Almacenar la reseña localmente.
-2. Mostrar mensaje de confirmación local: “Gracias por tu reseña, se publicará pronto”.
-3. Enviar al servidor cuando vuelva la red.
 
+_Scenario:_
+The student leaves a review right after finishing a session, but there’s no connection.
 
-**See notifications**
-_Escenario:_
-El usuario intenta ver notificaciones pero no hay conexión.
-_Estrategia:_
-1. Mostrar notificaciones cacheadas.
-2. Mostrar mensaje como: “Conectando para buscar nuevas notificaciones…”.
-3. Cuando se recupere la red, sincronizar automáticamente en segundo plano.
+_Strategy:_
+* Store the review locally.
+* Show local confirmation: “Thanks for your review, it will be posted soon.”
+* Send to the server when the network is available again.
+
+_Justification:_
+Maintains the momentum of giving feedback, avoids data loss, and assures users that their input will be published without further effort once connectivity is restored.
+
+**See notifications**
+
+_Scenario:_
+The user tries to view notifications but there is no connection.
+
+_Strategy:_
+* Show cached notifications.
+* Show a message like: “Connecting to fetch new notifications…”
+* Automatically sync in the background once the network is recovered.
+
+_Justification:_
+Ensures users still have access to previous updates, reduces frustration by communicating clearly, and provides a seamless sync experience once online.
 
 # Business Questions
 * What universities and subjects have the highest demand for tutoring services? (Type 4)
