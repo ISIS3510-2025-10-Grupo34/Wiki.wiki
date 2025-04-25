@@ -23,10 +23,10 @@ _Caching and retrieving strategy:_
 * In the same screen both for student and tutor when they press continue after filling the form, before going into the next screen there is a query to the backend to check if the used email has already been registered in the system, if the user doesnt have connection when he presses continue it will show an error saying that the form has been saved but that they can continue until they recover connection. The form will be saved locally using a local relational db.
 
 _Storage type:_
-*We will use a local database (Room for android) to store the registration forms
+* We will use a local database (Room for android) to store the registration forms
 
 _Stored data type:_
-*Strings from each field in the registration form
+* Strings from each field in the registration form
 
 _Justification:_
 Prevents data loss and improves user experience by preserving input so he doesnt have to input the information again once he ragains connection. Visual feedback keeps the user informed.
