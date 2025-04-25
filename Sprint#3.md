@@ -1,18 +1,37 @@
 # Eventual conectivity scenarios
-**Register:**
+**Register-01:**
 
 _Scenario:_
 The user is registering, fills out the form and clicks "Register", but loses connection just before the request is sent.
 
-_Strategy:_
+_Strategy (System stimuli and responses):_
 * Save the form locally until a connection is available and user is able to complete registration succesfully.
 * Visual feedback: "Saving registration... You can try again once connection is restored."
 * User can exit the app and once he again enters the registration step, the form will be loaded.
 * The form is deleted once the user registers succesfully.
 * The form is updated if the user tries registration again and changes information if the registration fails do to lack of connection
 
+_Possible Antipatterns :_
+* Not showing anything when the user presses register on the form while not having connection, this will cause the system to ramain stall since it cannot continue to the next screen but the user wont know why so it is effectivily a loss of functionality
+* Allowing the user to continue from the step that checks if the email used has already been registered on the system if they dont have connection, this will allow the user to beleive that the email used is valid and if he recovers connection on the last step and presses register he will get an error saying that the email has been used already forcing them to go back multiple steps to change the email, thus having a bad user experience.
+* Not saving any information from the form if there isnt connection will force the user to input his information again when retying, thus having a bad user experience
+
+_Caching and retrieving strategy:_
+* No caching in this strategy since we will use local storage since its more useful because it allows users to exit the app and conserve their form
+* Regarding data retrieving there a re a few steps that use data retrieving. First in the tutor registration both the univeristys and areas of expertise are fetched from the backend once the suser enter the screen, if there isnt connection when the user enters if would show a message when the user tries to select either a university or an area of expertise saying they cant be selected since there isnt internet connection. If when entering this screen there is connection and the universities and areas of expertise are succesfully fetched but the user loses connection after this, they will remin stored in a variable so they can select them regardless of connection.
+* The previous strategy works the same way for the student registration with the difference that students have a major instead of area of expertise.
+* In the same screen both for student and tutor when they press continue after filling the form, before going into the next screen there is a query to the backend to check if the used email has already been registered in the system, if the user doesnt have connection when he presses continue it will show an error saying that the form has been saved but that they can continue until they recover connection. The form will be saved locally using a local relational db.
+
+_Storage type:_
+*We will use a local database (Room for android) to store the registration forms
+
+_Stored data type:_
+*Strings from each field in the registration form
+
 _Justification:_
 Prevents data loss and improves user experience by preserving input so he doesnt have to input the information again once he ragains connection. Visual feedback keeps the user informed.
+
+_Diagram:_
 
 **Login**
 
