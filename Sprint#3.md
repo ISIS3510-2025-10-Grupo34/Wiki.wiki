@@ -197,6 +197,37 @@ _Stored data type:_
 _Justification:_
 Ensures users still have access to previous updates, reduces frustration by communicating clearly, and provides a seamless sync experience once online.
 
+## Review sessions
+_Scenario:_
+The student wants to see the tutoring sessions pending for review but loses connection before they can fetch them.
+
+_Strategy (System stimuli and responses):_
+* The system will attempt to load the sessions from the cache if the connection is lost.
+* Once the connection is restored, the system will refresh the sessions list and show any sessions that were pending review.
+* If no sessions are found in the cache, the user will be informed that no sessions are pending review due to the lack of connection.
+
+_Possible Antipatterns:_
+
+* Not providing any feedback when the user tries to fetch tutoring sessions while offline, which could lead the user to think there are no sessions to review or that the app is unresponsive.
+* Not caching sessions, causing the user to lose track of sessions pending review if they are offline.
+* Not informing the user about the pending review status, which may leave them confused about the system's state.
+
+_Caching and retrieving strategy:_
+
+* Sessions pending review are cached once they are fetched with a connection.
+* If the user is offline, the cached sessions will be shown. Once the connection is restored, the system will attempt to refresh the list and fetch any new pending sessions.
+
+_Storage type:_
+
+Local database to store sessions pending review.
+
+_Stored data type:_
+
+* Session details: tutor name, course name, session date, review status (pending), student ID.
+
+_Justification:_
+This strategy ensures that the student can always access their pending reviews even while offline, improving the user experience. Feedback will keep the user informed on the status of the system.
+
 # Business Questions
 * What universities and subjects have the highest demand for tutoring services? (Type 4)
 * Which screens in the app do students spend the most time on? (Type 4)
