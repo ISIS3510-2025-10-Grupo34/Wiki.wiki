@@ -251,5 +251,17 @@ Booking
 ## Caching
 Keep User Logged In
 
+## Storage
+
+| what is saved?                   | why is it saved?                                                                                                                                         | where is it saved?                                   |
+|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
+| User Credentials                  | Sensitive data required for start-up                                                                                                                    | hybrid. <br>**local**: app specific files <br>**remote**: storage server |
+| Hospitals Photos                  | Fetched once when required and available until app gets killed. Not a crucial component of the app                                                      | **local**: cached                                    |
+| Appointments Information          | Has to be available everytime the user requires it. The data needs to be coherent.                                                                       | hybrid. <br>**local**: SQL DB <br>**remote**: SQL DB  |
+| Medical Records                   | Has to be available everytime the user requires it. The data needs to be coherent.                                                                       | hybrid. <br>**local**: SQL DB <br>**remote**: SQL DB  |
+| User Personalized Profile Photo   | Information only relevant to user. The user can configure it and the path will be persisted and used whenever the photo is needed.                      | **local**: shared preferences                        |
+| Physicians Information            | Relevant information when the user wants to check for available physicians within a hospital, but not crucial for offline use                          | **remote**: SQL DB                                   |
+
+
 # Ethical video
 https://www.youtube.com/watch?v=YGRavQRhq0E
