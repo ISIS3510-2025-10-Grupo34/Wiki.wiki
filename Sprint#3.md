@@ -1,5 +1,5 @@
 # Eventual conectivity scenarios
-**Register-01:**
+## Register-01:
 
 _Scenario:_
 The user is registering, fills out the form and clicks "Register", but loses connection just before the request is sent.
@@ -34,7 +34,7 @@ _Diagram:_
 ![DataBase TutorApp - Página 3(1)](https://github.com/user-attachments/assets/2cf2e7ac-b21a-43ed-9806-153bb3a285f4)
 
 
-**Login-02**
+## Login-02
 
 _Scenario:_
 The user tries to log in without a connection.
@@ -64,7 +64,7 @@ Enables limited offline functionality while maintaining security. Ensures a smoo
 
 _Diagram:_
 
-**Home Page**
+## Home Page
 
 _Scenario:_
 The app tries to load user information (upcoming sessions, messages, suggestions), but there is no connection.
@@ -77,7 +77,7 @@ _Strategy:_
 _Justification:_
 Preserves a sense of continuity and avoids showing empty screens. Gives users the option to retry when desired and keeps them informed about the network state.
 
-**Send notification**
+## Send notification
 
 _Scenario:_
 The user wants to send a notification to a tutor or student but loses connection before the request is sent.
@@ -108,7 +108,7 @@ _Stored data type:_
 _Justification:_
 Prevents loss of critical communications, enables tutors to continue working uninterrupted, and builds trust by confirming that the action will complete when possible.
 
-**Booking a session**
+## Booking a session
 
 _Scenario:_
 A student tries to book a tutoring session but loses connection just before confirming.
@@ -121,7 +121,7 @@ _Strategy:_
 _Justification:_
 Avoids failed or duplicate bookings, improves user satisfaction by preserving the action, and handles retries smoothly in the background while keeping users informed.
 
-**Add tutoring session**
+## Add tutoring session
 
 _Scenario:_
 A tutor adds availability but there are network issues.
@@ -134,7 +134,7 @@ _Strategy:_
 _Justification:_
 Ensures no effort is lost due to network problems, and gives clear visual cues about the sync status. The soft warning keeps communication clear without interrupting the workflow.
 
-**Leave a review**
+## Leave a review
 
 _Scenario:_
 The student leaves a review right after finishing a session, but there’s no connection.
@@ -168,7 +168,7 @@ _Stored data type:_
 _Justification:_
 This strategy prevents data loss and improves user experience by ensuring reviews are sent even when the user is offline. Visual feedback keeps the user informed of the system's status.
 
-**See notifications**
+## See notifications
 
 _Scenario:_
 The user tries to view notifications but there is no connection.
