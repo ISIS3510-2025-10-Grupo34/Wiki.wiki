@@ -83,7 +83,7 @@ _Caching and retrieving strategy:_
 * Local storage is used to persist notifications in case the app is closed or the user exits the notification flow. Once the user has an internet connection, the notifications will be sent, ensuring the process continues smoothly.
 
 _Storage type:_
-*We will use the local cache to store the notifications while offline.
+* We will use the local cache to store the notifications while offline.
 
 _Stored data type:_
 * Notification details: title, message, place, deadline.
@@ -123,12 +123,33 @@ _Scenario:_
 The student leaves a review right after finishing a session, but there’s no connection.
 
 _Strategy:_
-* Store the review locally.
-* Show local confirmation: “Thanks for your review, it will be posted soon.”
-* Send to the server when the network is available again.
+
+* The review will be saved locally in case the user is offline and will be submitted once the connection is restored.
+* Visual feedback: "There´s no connection. Your review was saved and will be sent automatically when you are back online."
+* If the user exits the app and reopens it, the system will check for any unsent reviews and attempt to submit them once the connection is restored.
+* Once the review is successfully sent, it will be removed from the local queue and the user will see a notification: "# Review sent"
+
+_Possible Antipatterns:_
+
+* Not showing any feedback when the user tries to submit a review offline, which can lead to confusion and the user thinking that the system has failed.
+* Allowing the user to proceed with leaving a review without informing them about the lack of connection, resulting in no feedback when the action fails.
+* Saving the review locally but not notifying the user about the pending submission, leaving them unaware that their review hasn't been submitted yet.
+
+_Caching and retrieving strategy:_
+
+* The review is saved locally in a queue when the user is offline. When the user regains connection, the system will attempt to send the review to the server.
+* Local storage ensures that no review is lost, even if the user exits the app or the app crashes before the review is submitted.
+
+_Storage type:_
+
+* We will use local cache to store unsent reviews.
+
+_Stored data type:_
+
+* Review details: session ID, tutor ID, student ID, rating, comments, timestamp, status (pending/sent).
 
 _Justification:_
-Maintains the momentum of giving feedback, avoids data loss, and assures users that their input will be published without further effort once connectivity is restored.
+This strategy prevents data loss and improves user experience by ensuring reviews are sent even when the user is offline. Visual feedback keeps the user informed of the system's status.
 
 **See notifications**
 
@@ -136,9 +157,25 @@ _Scenario:_
 The user tries to view notifications but there is no connection.
 
 _Strategy:_
-* Show cached notifications.
-* Show a message like: “Connecting to fetch new notifications…”
+* The system will attempt to load notifications from the cache if the connection is lost.
+* Visual feedback: “No connection. Showing saved notifications”
 * Automatically sync in the background once the network is recovered.
+
+_Possible Antipatterns:_
+
+* Not providing any feedback to the user when attempting to fetch notifications while offline, leading them to believe that no notifications exist or that the app is unresponsive.
+* Allowing the user to continue navigating without informing them about the lack of internet connection, causing confusion when no notifications are loaded.
+* Not caching the notifications, which would result in the user losing important updates while offline.
+
+_Caching and retrieving strategy:_
+* Notifications are cached the first time they are fetched with a connection.
+* When the user loses connection, the cached notifications will be displayed, and once the connection is restored, new notifications will be fetched from the server.
+
+_Storage type:_
+* Shared preferences to store notifications while offline.
+
+_Stored data type:_
+* Notification details: message content, sender, timestamp, status (read/unread).
 
 _Justification:_
 Ensures users still have access to previous updates, reduces frustration by communicating clearly, and provides a seamless sync experience once online.
