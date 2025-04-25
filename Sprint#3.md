@@ -34,19 +34,35 @@ _Diagram:_
 ![DataBase TutorApp - Página 3(1)](https://github.com/user-attachments/assets/2cf2e7ac-b21a-43ed-9806-153bb3a285f4)
 
 
-**Login**
+**Login-02**
 
 _Scenario:_
 The user tries to log in without a connection.
 
-_Strategy:_
-* Store encrypted credentials locally (if the user has previously logged in).
+_Strategy(System stimuli and responses):_
+* Store encrypted credentials locally (last login session).
+* If the user enters the app and hasnt log out he wont have to login, session is stored.
 * Allow limited offline mode with access only to previously loaded features (such as viewing the home screen).
-* Show a clear message: “No connection. Please log in when the network is restored.”
+* If the user isnt logged in, show a clear message: “No connection. Please log in when the network is restored.”
+_Possible Antipatterns :_
+* User tries to login without connection and it returns an connection error that the user cannot understand
+* User tries to login without connection and app stays frozen since it cannot go to the next step, it doesnt show anything to the user (lost of functionality)
+
+_Caching and retrieving strategy:_
+* There isnt a caching strategy per se, the session is stored in local storage
+* If there is a session stored locally the user will go directly into the main screen, retrieving session data from local storage (Show tutors)
+* If there isnt a session stored locally and the user doesnt have connection, it will show a message stating that they need to wait till they regain connection
+
+_Storage type:_
+* We will use a local database (Room for android) to store the session data
+
+_Stored data type:_
+* Encrypted jwt with user data
 
 _Justification:_
 Enables limited offline functionality while maintaining security. Ensures a smoother experience for returning users and clearly communicates limitations caused by the lack of connectivity.
 
+_Diagram:_
 **Home Page**
 
 _Scenario:_
