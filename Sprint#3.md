@@ -44,6 +44,7 @@ _Strategy(System stimuli and responses):_
 * If the user enters the app and hasnt log out he wont have to login, session is stored.
 * Allow limited offline mode with access only to previously loaded features (such as viewing the home screen).
 * If the user isnt logged in, show a clear message: “No connection. Please log in when the network is restored.”
+* When the user logs out, session data is deleted
 _Possible Antipatterns :_
 * User tries to login without connection and it returns an connection error that the user cannot understand
 * User tries to login without connection and app stays frozen since it cannot go to the next step, it doesnt show anything to the user (lost of functionality)
@@ -63,7 +64,7 @@ _Justification:_
 Enables limited offline functionality while maintaining security. Ensures a smoother experience for returning users and clearly communicates limitations caused by the lack of connectivity.
 
 _Diagram:_
-![DataBase TutorApp - Página 4](https://github.com/user-attachments/assets/261aeb4e-3a7f-4b2b-aa61-dc86d72cf83b)
+![DataBase TutorApp - Página 4(1)](https://github.com/user-attachments/assets/6762a3c1-1cf1-4c24-bf5a-0640beea549b)
 
 ## Home Page
 
