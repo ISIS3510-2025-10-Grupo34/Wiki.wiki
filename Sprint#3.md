@@ -63,6 +63,7 @@ _Justification:_
 Enables limited offline functionality while maintaining security. Ensures a smoother experience for returning users and clearly communicates limitations caused by the lack of connectivity.
 
 _Diagram:_
+
 **Home Page**
 
 _Scenario:_
