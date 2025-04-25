@@ -5,13 +5,14 @@ _Scenario:_
 The user is registering, fills out the form and clicks "Register", but loses connection just before the request is sent.
 
 _Strategy:_
-* Save the form locally until a connection is available.
-* Automatically retry sending once the network is detected.
-* Visual feedback: "Saving registration... Will be sent when connected."
-* Timeout + Retry backoff in case of intermittent reconnection.
+* Save the form locally until a connection is available and user is able to complete registration succesfully.
+* Visual feedback: "Saving registration... You can try again once connection is restored."
+* User can exit the app and once he again enters the registration step, the form will be loaded.
+* The form is deleted once the user registers succesfully.
+* The form is updated if the user tries registration again and changes information if the registration fails do to lack of connection
 
 _Justification:_
-Prevents data loss and improves user experience by preserving input and handling resubmission automatically. Visual feedback keeps the user informed, and smart retries avoid overloading the server during unstable connections.
+Prevents data loss and improves user experience by preserving input so he doesnt have to input the information again once he ragains connection. Visual feedback keeps the user informed.
 
 **Login**
 
