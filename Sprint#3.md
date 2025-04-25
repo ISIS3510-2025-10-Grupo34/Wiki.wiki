@@ -97,6 +97,7 @@ _Justification:_
 Allows the user to check ther information even when there isnt connection, nevertheless we dont store pending reviews since there isnt anything that the user can do with this information and it will confuse them when they are unable to do a review
 
 _Diagram:_
+![DataBase TutorApp - Página 4(2)](https://github.com/user-attachments/assets/e606c31e-2cda-42f0-bf2e-37e70cfcc380)
 
 
 ## Home Page
@@ -294,7 +295,7 @@ Keep User Logged In
 | User Credentials                  | Sensitive data required for start-up                                                                                                                    | hybrid. <br>**local**:SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
 | Register form                  | In case user loses connection when it was already filled and coudnt complete register process, this improves ux                                              | **local**: SQL DB (Room)|
 | Universities/Majors/AOE's  (Register form)        |So the user can complete register form without connection                                                                     | **local**: Cache  |
-|                 |                                                                 |  |
+| Student profile info                |    So student can see their info and be able to log out being sure that he is in the correct account                                                             | hybrid. <br>**local**:SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
 |   |                  |                 |
 |          |                      |                                    |
 
