@@ -258,9 +258,9 @@ Keep User Logged In
 | User Credentials                  | Sensitive data required for start-up                                                                                                                    | hybrid. <br>**local**:SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
 | Register form                  | In case user loses connection when it was already filled and coudnt complete register process, this improves ux                                              | **local**: SQL DB (Room)|
 | Universities/Majors/AOE's  (Register form)        |So the user can complete register form without connection                                                                     | **local**: Cache  |
-| Medical Records                   | Has to be available everytime the user requires it. The data needs to be coherent.                                                                       | hybrid. <br>**local**: SQL DB <br>**remote**: SQL DB  |
-| User Personalized Profile Photo   | Information only relevant to user. The user can configure it and the path will be persisted and used whenever the photo is needed.                      | **local**: shared preferences                        |
-| Physicians Information            | Relevant information when the user wants to check for available physicians within a hospital, but not crucial for offline use                          | **remote**: SQL DB                                   |
+|                 |                                                                 |  |
+|   |                  |                 |
+|          |                      |                                    |
 
 
 # Ethical video
