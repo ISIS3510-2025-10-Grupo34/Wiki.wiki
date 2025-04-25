@@ -110,6 +110,9 @@ _Stored data type:_
 _Justification:_
 Prevents loss of critical communications, enables tutors to continue working uninterrupted, and builds trust by confirming that the action will complete when possible.
 
+_Diagram:_
+![image](https://github.com/user-attachments/assets/2c8b7a65-1b56-4ae2-aded-c1b068109e8f)
+
 ## Booking a session
 
 _Scenario:_
