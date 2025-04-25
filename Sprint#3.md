@@ -63,6 +63,7 @@ _Justification:_
 Enables limited offline functionality while maintaining security. Ensures a smoother experience for returning users and clearly communicates limitations caused by the lack of connectivity.
 
 _Diagram:_
+![DataBase TutorApp - Página 4](https://github.com/user-attachments/assets/261aeb4e-3a7f-4b2b-aa61-dc86d72cf83b)
 
 ## Home Page
 
