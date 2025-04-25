@@ -66,6 +66,39 @@ Enables limited offline functionality while maintaining security. Ensures a smoo
 _Diagram:_
 ![DataBase TutorApp - Página 4(1)](https://github.com/user-attachments/assets/6762a3c1-1cf1-4c24-bf5a-0640beea549b)
 
+## Student profile-03
+
+_Scenario:_
+The user tries to access student profile without connection
+
+_Strategy(System stimuli and responses):_
+* When user logs in profile information is retrieved and stored locally
+* When the user access their profile their information is first retrieved from backend and if there isnt connection is retrieved locally
+* Some information from the student profile is only shown with connection with the backed, specifically the pending reviews for booked sessions
+* When there isnt connection a message will be shown on the pending reviews for booked sessions explaining that there isnt connection so they cant be shown
+* Student profile info is updated locally when retrieved from backend
+
+_Possible Antipatterns :_
+* Student profile keeps loading if there isnt connection, making the user beleive there is an error with the app
+* No message is shown for the pending reviews making the user beleive he has none
+
+_Caching and retrieving strategy:_
+* There isnt a caching strategy per se, the user profile info is stored in local storage
+* When user logs in profile information is retrieved and stored locally
+* When the user access their profile their information is first retrieved from backend and if there isnt connection is retrieved locally
+
+_Storage type:_
+* We will use a local database (Room for android) to store the user profile data
+
+_Stored data type:_
+* Strings for the information, profile picture is not stored
+
+_Justification:_
+Allows the user to check ther information even when there isnt connection, nevertheless we dont store pending reviews since there isnt anything that the user can do with this information and it will confuse them when they are unable to do a review
+
+_Diagram:_
+
+
 ## Home Page
 
 _Scenario:_
