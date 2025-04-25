@@ -63,12 +63,30 @@ Preserves a sense of continuity and avoids showing empty screens. Gives users th
 **Send notification**
 
 _Scenario:_
-A tutor tries to send a notification to a student, but there is no connection.
+The user wants to send a notification to a tutor or student but loses connection before the request is sent.
 
 _Strategy:_
-* Save the notification in a local queue.
-* Implement an offline message queue and send it once the network is recovered.
-* Show: "Your notification will be sent once the connection is restored."
+* The system will attempt to send the notification in the background once the connection is restored.
+* Visual feedback: "There was an error sending the notification. It was saved locally for later sending".
+* As is not possible to retrieve the location of the university, the notification will be sent as "General".
+* If the user exits the app and reopens it, the notification request will be automatically retried once connection is available.
+* Once the notification is successfully sent, it will be removed from the retry queue.
+* In case the user sends multiple notifications while offline, they will all be queued and sent once the connection is back.
+
+_Possible Antipatterns:_
+* Not showing any visual feedback when the user attempts to send a notification while offline, which can confuse the user and make them think that the system is not responding or that the notification was lost.
+* Allowing the user to proceed with notification sending without informing them about the lack of connection, leaving them unsure if the action succeeded or failed when they regain connection.
+* Storing multiple notifications locally but not providing any indication that the notification is waiting to be sent, causing the user to not know the action was queued.
+
+_Caching and retrieving strategy:_
+* Notifications are stored locally in a queue and will be sent once the connection is restored.
+* Local storage is used to persist notifications in case the app is closed or the user exits the notification flow. Once the user has an internet connection, the notifications will be sent, ensuring the process continues smoothly.
+
+_Storage type:_
+*We will use the local cache to store the notifications while offline.
+
+_Stored data type:_
+* Notification details: title, message, place, deadline.
 
 _Justification:_
 Prevents loss of critical communications, enables tutors to continue working uninterrupted, and builds trust by confirming that the action will complete when possible.
