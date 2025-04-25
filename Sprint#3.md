@@ -30,7 +30,8 @@ _Justification:_
 Prevents data loss and improves user experience by preserving input so he doesnt have to input the information again once he ragains connection. Visual feedback keeps the user informed.
 
 _Diagram:_
-![DataBase TutorApp - Página 3](https://github.com/user-attachments/assets/a6902322-9963-480e-8834-cd58dad76e5c)
+
+![DataBase TutorApp - Página 3(1)](https://github.com/user-attachments/assets/2cf2e7ac-b21a-43ed-9806-153bb3a285f4)
 
 
 **Login**
