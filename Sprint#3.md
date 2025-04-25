@@ -197,6 +197,9 @@ _Stored data type:_
 _Justification:_
 Ensures users still have access to previous updates, reduces frustration by communicating clearly, and provides a seamless sync experience once online.
 
+_Diagram:_
+![image](https://github.com/user-attachments/assets/8db0f9de-8710-47a8-bd57-8e7026749d3e)
+
 ## Review sessions
 _Scenario:_
 The student wants to see the tutoring sessions pending for review but loses connection before they can fetch them.
@@ -227,6 +230,10 @@ _Stored data type:_
 
 _Justification:_
 This strategy ensures that the student can always access their pending reviews even while offline, improving the user experience. Feedback will keep the user informed on the status of the system.
+
+_Diagram:_
+![image](https://github.com/user-attachments/assets/d1ad6d06-7d0b-4a02-97c5-94d6cd7ac20e)
+
 
 # Business Questions
 * What universities and subjects have the highest demand for tutoring services? (Type 4)
