@@ -17,7 +17,7 @@ _Possible Antipatterns :_
 * Not saving any information from the form if there isnt connection will force the user to input his information again when retying, thus having a bad user experience
 
 _Caching and retrieving strategy:_
-* The registration flow retrieves universities for both student and tutors,majors for students and areas of expertise for tutors. This are cached the first time that the user enters the registration flow with connection. If the user has never done this and he doesnt have internet connection he wont be able to select them,a message will appear saying they can select an univeristy/area of expertise/major since they dont have internet connection. If the user has internet connection it will fetch them to bring the latest info, this will also update the cache. If the user has done it before but he doesnt have internet connection this will be retrieved from cache. This is effectevely the Cached on network response strategy. 
+* The registration flow retrieves universities for both student and tutors,majors for students and areas of expertise for tutors. We decided not to cache this information, since if the user doesnt have network connection he wont be able to pass this screen anyway since the email cant be checked to see if its already used, instead we just use a message and a block on this selection list so the user isnt able to select them if there isnt internet connection and he is aware as the reason why.
 * In the same screen both for student and tutor when they press continue after filling the form, before going into the next screen there is a query to the backend to check if the used email has already been registered in the system, if the user doesnt have connection when he presses continue it will show an error saying that the form has been saved but that they can continue until they recover connection. The form will be saved locally using a local relational db.
 
 _Storage type:_
@@ -30,8 +30,7 @@ _Justification:_
 Prevents data loss and improves user experience by preserving input so he doesnt have to input the information again once he ragains connection. Visual feedback keeps the user informed.
 
 _Diagram:_
-
-![DataBase TutorApp - Página 3(1)](https://github.com/user-attachments/assets/2cf2e7ac-b21a-43ed-9806-153bb3a285f4)
+![DataBase TutorApp - Página 4(3)](https://github.com/user-attachments/assets/2d49b86a-e7cb-41d7-bd97-eaae94ddbbf2)
 
 
 ## Login
