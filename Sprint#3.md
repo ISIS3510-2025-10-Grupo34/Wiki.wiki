@@ -431,6 +431,11 @@ In short, without coroutines and Dispatchers.IO, we would do I/O and network on 
 The current caching strategy for tutoring sessions relies on an in-memory LRUCache. When data is needed, the app checks this cache first. If the required sessions aren't present (or considered stale), and network connectivity allows, it fetches them from the API. This new data is then added to the LRUCache, possibly removing the least recently used items if the cache capacity is exceeded. The actual capacity is of 10 Tutoring Sessions. When offline, the app can only display sessions that happen to be currently stored in the LRUCache. 
 
 ## Flutter
+Usamos la estrategia Cache on Network Response para datos como universidades, majors y áreas de expertise durante el registro. Cuando el usuario tiene conexión, estos catálogos se actualizan y se almacenan localmente, pero si no tiene internet, se recuperan desde el cache existente, permitiéndole completar el formulario.
+
+También implementamos Deferred Upload (Background Sync) para operaciones críticas como enviar notificaciones o reseñas. Cuando no hay conexión, las acciones se almacenan localmente y el sistema las reenvía automáticamente cuando la conexión se restablece.
+
+Finalmente, para mejorar la velocidad y garantizar el acceso continuo, aplicamos una estrategia Offline-First Access en áreas como el perfil del estudiante, notificaciones y sesiones de tutorías pendientes de reseña. La app carga siempre primero los datos locales y los actualiza en segundo plano cuando detecta que hay internet disponible.
 
 # Ethical video
 https://www.youtube.com/watch?v=YGRavQRhq0E
