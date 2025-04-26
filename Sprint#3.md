@@ -110,8 +110,28 @@ _Strategy:_
 * Use a pull-to-refresh component to retry when the network is back.
 * Visual indicators like "syncing" or "connection lost".
 
+
+_Possible Antipatterns:_
+* Showing a loading spinner indefinitely or preventing the user from interacting with the cached tutoring sessions while waiting for a connection that might not be restored soon.
+* Repeatedly trying to connect in the background without user intervention when the connection is known to be down. This drains the battery and can incur unnecessary data costs. 
+
+_Caching and retrieving strategy:_
+
+When the application successfully fetches fresh data from the server (tutoring sessions), this data is saved locally on the device (in the cache).
+The cache should always store the latest valid version of the received data.
+When loading the home page, the application first attempts to fetch fresh data from the server. If the connection attempt fails (due to no network, timeout, etc.), the application immediately looks for and retrieves the last valid data saved in the local cache.
+
+_Storage type:_
+* We will use cache to store the recent tutoring sessions.
+
+_Stored data type:_
+
+* The tutoring sessions are stored as objects that mirror the information received from the API.
+
 _Justification:_
 Preserves a sense of continuity and avoids showing empty screens. Gives users the option to retry when desired and keeps them informed about the network state.
+
+_Diagram:_
 
 ## Send notification
 
