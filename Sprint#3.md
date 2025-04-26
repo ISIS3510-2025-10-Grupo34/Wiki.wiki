@@ -227,6 +227,10 @@ _Stored data type:_
 _Justification:_
 This strategy prevents data loss and improves user experience by ensuring reviews are sent even when the user is offline. Visual feedback keeps the user informed of the system's status.
 
+_Diagram:_
+![image](https://github.com/user-attachments/assets/1175a6c9-77c7-437e-8efd-24eed3f4261f)
+
+
 ## See notifications
 
 _Scenario:_
