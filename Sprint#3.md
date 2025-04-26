@@ -192,9 +192,38 @@ _Strategy:_
 * Save the change locally and sync later.
 * Visually mark the slots as “pending synchronization”.
 * Show a gentle warning: “Your changes will be saved once you’re online.”
+* Send the data when the user is back online and notify the event.
+
+_Possible Antipatterns:_
+
+* Blocked app due to out of memory erros due to accumulation of pending data.
+* Unclear behavior dut to not expected erros.
+* Non-informative messages due to unexpected user behavior.
+
+_Caching and retrieving strategy:_
+
+* The tutoring session is posted always as is possible when the user has internet.
+* If the user does not have connection, the data is stored locally since is not something that could happen frecuently and to prevent the lost of informaction.
+* We are always monitoring the internet connections, if the user has internet again, the pendiend tuoring sessions will be posted.
+
+_Storage type:_
+
+Local storage.
+
+_Stored data type:_
+
+We are storing all the information needed to post de turing session:
+- Datetime: String
+- Tutor id: Int
+- University: Int
+- Subject: Int
+- Price: Int
 
 _Justification:_
 Ensures no effort is lost due to network problems, and gives clear visual cues about the sync status. The soft warning keeps communication clear without interrupting the workflow.
+
+_Diagram:_
+![Copia de User submits a review](https://github.com/user-attachments/assets/9476dd32-a366-4378-9260-cd060117226a)
 
 ## Leave a review
 
