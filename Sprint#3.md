@@ -434,6 +434,14 @@ The current caching strategy for tutoring sessions relies on an in-memory LRUCac
 We use the Cache on Network Response strategy for data such as universities, majors, and areas of expertise during the registration process. When the user has an internet connection, these catalogs are updated and stored locally. If there is no connection, the data is retrieved from the existing cache, allowing the user to complete the form without issues.
 We also implement Deferred Upload (Background Sync) for critical operations like sending notifications or submitting reviews. When there is no internet connection, these actions are stored locally and automatically resent once the connection is restored.
 Finally, to improve speed and ensure continuous access, we apply an Offline-First Access strategy in areas such as the student's profile, notifications, and tutoring sessions pending review. The app always loads local data first and updates it in the background when an internet connection becomes available.
-
+# Local storage strategies
+* Local SQL Database (Room):
+We use a local relational database to persist critical user data like registration forms, user credentials, student profiles, and pending actions (like notifications and reviews). This ensures data survival across app restarts and when offline.
+* Shared Preferences (Key-Value Storage):
+For lightweight data like tokens or flags (e.g., whether the user has seen the onboarding screen), we use Shared Preferences, which is quick and efficient for small, simple data.
+* Cache Files (Temporary Storage):
+We cache non-critical data such as universities, majors, and areas of expertise for registration. This allows fast access and offline usability but can be refreshed automatically when the network is available.
+* Background Task Queue (Local Queue):
+Actions like sending notifications or submitting reviews are stored locally in a queue when offline. Once the device detects a connection, these actions are processed and synced with the server in the background
 # Ethical video
 https://www.youtube.com/watch?v=YGRavQRhq0E
