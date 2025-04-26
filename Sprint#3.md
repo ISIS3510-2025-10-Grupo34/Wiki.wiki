@@ -261,7 +261,8 @@ _Justification:_
 Ensures users still have access to previous updates, reduces frustration by communicating clearly, and provides a seamless sync experience once online.
 
 _Diagram:_
-![image](https://github.com/user-attachments/assets/d90af63f-c6d0-4604-8dec-d8aa6a1db492)
+![image](https://github.com/user-attachments/assets/6e1d30e3-3568-4fd0-9c45-893bb6eb8dd5)
+
 
 
 
@@ -297,7 +298,8 @@ _Justification:_
 This strategy ensures that the student can always access their pending reviews even while offline, improving the user experience. Feedback will keep the user informed on the status of the system.
 
 _Diagram:_
-![image](https://github.com/user-attachments/assets/d1ad6d06-7d0b-4a02-97c5-94d6cd7ac20e)
+![image](https://github.com/user-attachments/assets/6ceccfa2-2e81-4672-8b3f-b0470a877fb2)
+
 
 
 # Business Questions
