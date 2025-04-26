@@ -183,6 +183,32 @@ _Strategy:_
 _Justification:_
 Avoids failed or duplicate bookings, improves user satisfaction by preserving the action, and handles retries smoothly in the background while keeping users informed.
 
+_Possible Antipatterns:_
+
+* Not disabling the confirm button when there is no connection, leading to multiple failed attempts and confusion.
+* Showing an indefinite loading spinner without feedback, making the user think the app is stuck or malfunctioning.
+* Allowing the user to think the booking was successful when it wasn't due to connection loss, causing frustration later when no session appears booked.
+* Not informing the user that the booking was lost if another student booked the session first while offline.
+
+_Caching and retrieving strategy:_
+
+* When the student attempts to book the session, if there is no connection, the booking request (session ID, student ID, selected options) is stored locally in a queue.
+* The app listens for network recovery events and, once the connection is restored, attempts to process pending bookings by submitting them to the backend.
+* If the slot is no longer available when the retry happens, the booking attempt is marked as failed and the user is notified.
+
+_Storage type:_
+
+* We will use the local cache to store pending booking attempts.
+
+_Stored data type:_
+
+* Booking attempt details: session ID, student ID, booking timestamp, status (pending/sent/failed).
+
+_Justification:_
+Avoids failed or duplicate bookings, improves user satisfaction by preserving the action, and handles retries smoothly in the background while keeping users informed about the final status of their booking.
+
+_Diagram:_
+
 ## Add tutoring session
 
 _Scenario:_
