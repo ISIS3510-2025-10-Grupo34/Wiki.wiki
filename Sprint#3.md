@@ -391,6 +391,8 @@ _Diagram:_
 | Session reviews                         | If the user loses connection while submitting a review, it will be retried later                                                                       | **local**: Cache                             |
 | Notifications received                  | Allows the user to see past notifications even without connection                                                                                       | **local**: Cache                        |
 | Tutoring sessions pending for review    | So the user can still access sessions that need a review when offline                                                                                   | **local**: Cache                             |
+| Tutor profile info                    | So tutor can see their info and be able to log out being sure that he is in the correct account                                                       | hybrid. <br>**local**: SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
+| Tutoring sessions pending to publish | We do not want to be sensitive if tries to publish a tutoring session, but has a bad connecition. That is why is stored locally to not lost any tutoring session and post it we the user has internet again                                                       | hybrid. <br>**local**: SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
 
 # Multi-threading strategies
 ## Flutter
