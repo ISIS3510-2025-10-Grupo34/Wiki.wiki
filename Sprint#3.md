@@ -165,7 +165,8 @@ _Justification:_
 Prevents loss of critical communications, enables tutors to continue working uninterrupted, and builds trust by confirming that the action will complete when possible.
 
 _Diagram:_
-![image](https://github.com/user-attachments/assets/2c8b7a65-1b56-4ae2-aded-c1b068109e8f)
+![image](https://github.com/user-attachments/assets/bc97b9f4-28a8-463f-ad1d-4391998843d7)
+
 
 ## Booking a session
 
