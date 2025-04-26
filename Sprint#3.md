@@ -346,10 +346,9 @@ The best use case for the isolate strategy is when our application needs to do a
 In this snippet we can see how in the file tutoring_session_service.dart we use a function called _isolateEntryPoint that makes the network request and json decoding. This function is wrapped in the isolate so it is its own process and when its done it sends its output to the port that has the receiver.
 
 
-
 ## Kotlin
 
-![WriteReviewViewModel kt](https://github.com/user-attachments/assets/5e203a6a-7a3c-4431-8166-425f787afa31)
+![WriteReviewViewModel kt (1)](https://github.com/user-attachments/assets/4757f933-bbdb-481a-9f2e-5f2fc0a0a606)
 
 In this snippet we are coroutines so that the whole process of reading and sending review drafts is done without blocking the main UI thread, which is critical in Android to keep the interface fluid. 
 
