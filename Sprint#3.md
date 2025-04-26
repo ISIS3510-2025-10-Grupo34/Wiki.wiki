@@ -333,7 +333,7 @@ Flutter is a single-threaded framework, because of this we can't do any multi-th
 
 The best use case for the isolate strategy is when our application needs to do a cpu intensive operation that might take a while and potentially block the main loop. But since our application doesn't have any cpu intensive operations we will use it in a network request. When we request the tutoring sessions information for our homescreen is very important to display this data as soon as possible so it can be a good idea to prioritize showing this.For the other network request we will use the future async await strategies.
 
-##Kotlin
+## Kotlin
 
 # Ethical video
 https://www.youtube.com/watch?v=YGRavQRhq0E
