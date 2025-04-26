@@ -312,7 +312,17 @@ _Diagram:_
 * Wich are the best rated tutors similar (course) to a tutor ? (Type 2) 
 
 ## Features
-Booking
+* Authentication (Login, Register, Logout)
+* Publish a tutoring session
+* Price recommendation for tutoring session (Smart feature)
+* Show tutoring sessions
+* Book a tutoring session
+* Review a tutoring session
+* Live tutoring session (Context aware)
+* Student profile
+* Tutor profile
+
+
 
 ## Storage
 
