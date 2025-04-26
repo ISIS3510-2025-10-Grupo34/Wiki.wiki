@@ -261,8 +261,7 @@ _Justification:_
 Ensures users still have access to previous updates, reduces frustration by communicating clearly, and provides a seamless sync experience once online.
 
 _Diagram:_
-![image](https://github.com/user-attachments/assets/6e1d30e3-3568-4fd0-9c45-893bb6eb8dd5)
-
+![image](https://github.com/user-attachments/assets/d90af63f-c6d0-4604-8dec-d8aa6a1db492)
 
 
 
@@ -298,8 +297,7 @@ _Justification:_
 This strategy ensures that the student can always access their pending reviews even while offline, improving the user experience. Feedback will keep the user informed on the status of the system.
 
 _Diagram:_
-![image](https://github.com/user-attachments/assets/6ceccfa2-2e81-4672-8b3f-b0470a877fb2)
-
+![image](https://github.com/user-attachments/assets/d1ad6d06-7d0b-4a02-97c5-94d6cd7ac20e)
 
 
 # Business Questions
@@ -322,12 +320,21 @@ Keep User Logged In
 |-----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
 | User Credentials                        | Sensitive data required for start-up                                                                                                                    | hybrid. <br>**local**: SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
 | Register form                           | In case user loses connection when it was already filled and couldn’t complete register process, this improves UX                                       | **local**: SQL DB (Room)                             |
+| Universities/Majors/AOE's (Register)    | So the user can complete register form without connection                                                                                               | **local**: Cache                                     |
 | Student profile info                    | So student can see their info and be able to log out being sure that he is in the correct account                                                       | hybrid. <br>**local**: SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
-| Notifications to send                   | In case the user is offline, notifications are saved and sent when connection is restored                                                              | **local**: Cache  <br> **remote**:Backend (Postgres SQL)                           |
-| Session reviews                         | If the user loses connection while submitting a review, it will be retried later                                                                       | **local**: Cache <br> **remote**:Backend (Postgres SQL)                            |
+| Notifications to send                   | In case the user is offline, notifications are saved and sent when connection is restored                                                              | **local**: Cache                             |
+| Session reviews                         | If the user loses connection while submitting a review, it will be retried later                                                                       | **local**: Cache                             |
 | Notifications received                  | Allows the user to see past notifications even without connection                                                                                       | **local**: Cache                        |
 | Tutoring sessions pending for review    | So the user can still access sessions that need a review when offline                                                                                   | **local**: Cache                             |
 
+# Multi-threading strategies
+## Flutter
+Flutter is a single-threaded framework, because of this we can't do any multi-threading strategies but regardless we can do some things to improve the performance of the application and avoid UI lag and freezes. Flutter provides us with 2 tools, **future**s with async await and the **isolate** method. The isolate method lets us spawn a different process with its own memory so it doesn't block the main execution loop, but it needs explicit communication with the main process to share its data since it has its own memory stack and heap. The future strategy is useful for processes that depend on the result of an external element, like a network request. When the future appears it tells the main loop to continue executing other code until it gets the result, when that happens the rest of the code after the async executes within the function containing the future.
+
+The best use case for the isolate strategy is when our application needs to do a cpu intensive operation that might take a while and potentially block the main loop. But since our application doesn't have any cpu intensive operations we will use it in a network request. When we request the tutoring sessions information for our homescreen is very important to display this data as soon as possible so it can be a good idea to prioritize showing this.
+
+For the other network request we will use the future async await strategies.
+##Kotlin
 
 # Ethical video
 https://www.youtube.com/watch?v=YGRavQRhq0E
