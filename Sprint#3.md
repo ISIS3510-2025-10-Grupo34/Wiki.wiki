@@ -314,9 +314,6 @@ _Diagram:_
 ## Features
 Booking
 
-## Caching
-Keep User Logged In
-
 ## Storage
 
 | what is saved?                           | why is it saved?                                                                                                                                         | where is it saved?                                   |
