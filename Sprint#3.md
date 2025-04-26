@@ -208,6 +208,8 @@ _Justification:_
 Avoids failed or duplicate bookings, improves user satisfaction by preserving the action, and handles retries smoothly in the background while keeping users informed about the final status of their booking.
 
 _Diagram:_
+![imagen](https://github.com/user-attachments/assets/ce1ab3f8-fb13-4b3c-8a3e-26e005386f9b)
+
 
 ## Add tutoring session
 
