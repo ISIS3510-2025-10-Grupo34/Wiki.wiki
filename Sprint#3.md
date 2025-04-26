@@ -261,7 +261,8 @@ _Justification:_
 Ensures users still have access to previous updates, reduces frustration by communicating clearly, and provides a seamless sync experience once online.
 
 _Diagram:_
-![image](https://github.com/user-attachments/assets/9c07b57e-3dc1-43c3-ade6-0966ce78d8cd)
+![image](https://github.com/user-attachments/assets/d90af63f-c6d0-4604-8dec-d8aa6a1db492)
+
 
 
 ## Review sessions
