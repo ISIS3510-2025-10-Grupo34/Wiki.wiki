@@ -223,7 +223,7 @@ _Justification:_
 Ensures no effort is lost due to network problems, and gives clear visual cues about the sync status. The soft warning keeps communication clear without interrupting the workflow.
 
 _Diagram:_
-![Copia de User submits a review (2)](https://github.com/user-attachments/assets/48ed46f7-02ae-4aa1-b2e8-a0321778252a)
+![Copia de User submits a review (3)](https://github.com/user-attachments/assets/4833b046-ac6d-4555-8986-769f767d7285)
 
 ## Leave a review
 
