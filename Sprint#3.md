@@ -290,14 +290,16 @@ Keep User Logged In
 
 ## Storage
 
-| what is saved?                   | why is it saved?                                                                                                                                         | where is it saved?                                   |
-|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
-| User Credentials                  | Sensitive data required for start-up                                                                                                                    | hybrid. <br>**local**:SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
-| Register form                  | In case user loses connection when it was already filled and coudnt complete register process, this improves ux                                              | **local**: SQL DB (Room)|
-| Universities/Majors/AOE's  (Register form)        |So the user can complete register form without connection                                                                     | **local**: Cache  |
-| Student profile info                |    So student can see their info and be able to log out being sure that he is in the correct account                                                             | hybrid. <br>**local**:SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
-|   |                  |                 |
-|          |                      |                                    |
+| what is saved?                           | why is it saved?                                                                                                                                         | where is it saved?                                   |
+|-----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
+| User Credentials                        | Sensitive data required for start-up                                                                                                                    | hybrid. <br>**local**: SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
+| Register form                           | In case user loses connection when it was already filled and couldn’t complete register process, this improves UX                                       | **local**: SQL DB (Room)                             |
+| Universities/Majors/AOE's (Register)    | So the user can complete register form without connection                                                                                               | **local**: Cache                                     |
+| Student profile info                    | So student can see their info and be able to log out being sure that he is in the correct account                                                       | hybrid. <br>**local**: SQL DB (Room) <br>**remote**: Backend (Postgres SQL) |
+| Notifications to send                   | In case the user is offline, notifications are saved and sent when connection is restored                                                              | **local**: Cache                             |
+| Session reviews                         | If the user loses connection while submitting a review, it will be retried later                                                                       | **local**: Cache                             |
+| Notifications received                  | Allows the user to see past notifications even without connection                                                                                       | **local**: Cache                        |
+| Tutoring sessions pending for review    | So the user can still access sessions that need a review when offline                                                                                   | **local**: Cache                             |
 
 
 # Ethical video
