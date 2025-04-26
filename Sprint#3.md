@@ -335,6 +335,10 @@ Keep User Logged In
 Flutter is a single-threaded framework, because of this we can't do any multi-threading strategies but regardless we can do some things to improve the performance of the application and avoid UI lag and freezes. Flutter provides us with 2 tools, **future**s with async await and the **isolate** method. The isolate method lets us spawn a different process with its own memory so it doesn't block the main execution loop, but it needs explicit communication with the main process to share its data since it has its own memory stack and heap. The future strategy is useful for processes that depend on the result of an external element, like a network request. When the future appears it tells the main loop to continue executing other code until it gets the result, when that happens the rest of the code after the async executes within the function containing the future.
 
 The best use case for the isolate strategy is when our application needs to do a cpu intensive operation that might take a while and potentially block the main loop. But since our application doesn't have any cpu intensive operations we will use it in a network request. When we request the tutoring sessions information for our homescreen is very important to display this data as soon as possible so it can be a good idea to prioritize showing this.For the other network request we will use the future async await strategies.
+![carbon](https://github.com/user-attachments/assets/669c735e-1170-47ef-bdbd-0fa571c64954)
+In this snippet we can see how in the file tutoring_session_service.dart we use a function called _isolateEntryPoint that makes the network request and json decoding. This function is wrapped in the isolate so it is its own process and when its done it sends its output to the port that has the receiver.
+
+
 
 ## Kotlin
 
