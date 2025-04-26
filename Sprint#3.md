@@ -342,5 +342,14 @@ In this snippet we can see how in the file tutoring_session_service.dart we use 
 
 ## Kotlin
 
+
+# Caching strategies
+
+## Kotlin
+
+The current caching strategy for tutoring sessions relies on an in-memory LRUCache. When data is needed, the app checks this cache first. If the required sessions aren't present (or considered stale), and network connectivity allows, it fetches them from the API. This new data is then added to the LRUCache, possibly removing the least recently used items if the cache capacity is exceeded. The actual capacity is of 10 Tutoring Sessions. When offline, the app can only display sessions that happen to be currently stored in the LRUCache. 
+
+## Flutter
+
 # Ethical video
 https://www.youtube.com/watch?v=YGRavQRhq0E
