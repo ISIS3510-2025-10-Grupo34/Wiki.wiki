@@ -309,7 +309,7 @@ _Diagram:_
 * What's the subject with more subscriptions? (Type 2) 
 * How much time does it take for a user to create a profile? (Type 1-Type 3) 
 * How many users upload a profile picture? (Type 3)
-* Wich are the best rated tutors similar (course) to a tutor ? (Type 2) 
+* Which are the best rated tutors similar (course) to a tutor ? (Type 2) 
 
 ## Features
 * Authentication (Login, Register, Logout)
