@@ -132,6 +132,9 @@ Preserves a sense of continuity and avoids showing empty screens. Gives users th
 
 _Diagram:_
 
+![image](https://github.com/user-attachments/assets/d993e0f2-7afe-42db-84b3-e9f0aa0b9786)
+
+
 ## Send notification
 
 _Scenario:_
