@@ -1,5 +1,5 @@
 # Eventual conectivity scenarios
-## Register-01:
+## Register:
 
 _Scenario:_
 The user is registering, fills out the form and clicks "Register", but loses connection just before the request is sent.
@@ -34,7 +34,7 @@ _Diagram:_
 ![DataBase TutorApp - Página 3(1)](https://github.com/user-attachments/assets/2cf2e7ac-b21a-43ed-9806-153bb3a285f4)
 
 
-## Login-02
+## Login
 
 _Scenario:_
 The user tries to log in without a connection.
@@ -257,7 +257,8 @@ _Justification:_
 Ensures users still have access to previous updates, reduces frustration by communicating clearly, and provides a seamless sync experience once online.
 
 _Diagram:_
-![image](https://github.com/user-attachments/assets/8db0f9de-8710-47a8-bd57-8e7026749d3e)
+![image](https://github.com/user-attachments/assets/9c07b57e-3dc1-43c3-ade6-0966ce78d8cd)
+
 
 ## Review sessions
 _Scenario:_
