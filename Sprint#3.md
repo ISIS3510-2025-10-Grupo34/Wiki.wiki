@@ -349,6 +349,22 @@ In this snippet we can see how in the file tutoring_session_service.dart we use 
 
 ## Kotlin
 
+![WriteReviewViewModel kt](https://github.com/user-attachments/assets/5e203a6a-7a3c-4431-8166-425f787afa31)
+
+In this snippet we are coroutines so that the whole process of reading and sending review drafts is done without blocking the main UI thread, which is critical in Android to keep the interface fluid. 
+
+Why coroutines and multithreading?
+
+- Do not block the UI
+- Database (dao.getAllDrafts(), dao.deleteDraft) are disk operations that can take a few seconds. If we were to do this on the main thread, the app would “freeze” while reading or writing.
+- viewModelScope.launch { ... } starts a coroutine on the main thread (by default), but asynchronously. This way the UI can still respond.
+- withContext(Dispatchers.IO) { ... } with a specialized I/O dispatcher (read/write files and DB, networking), we delegate those parts to an optimized thread pool.
+- On return from the withContext block, the coroutine returns to the original dispatcher (UI), so that states can be safely updated.
+- Although we process draft by draft sequentially, each step that could block (I/O disk, network) is either wrapped in withContext(IO) or is a suspend that does not stop the main thread.
+- Once everything is done, you emit a single event with _sentCount.emit(sent). That emit won't block your UI thread either, because it's a SharedFlow inside a coroutine.
+
+In short, without coroutines and Dispatchers.IO, we would do I/O and network on the main thread and the app would freeze the UI and might even crash.
+
 
 # Caching strategies
 
