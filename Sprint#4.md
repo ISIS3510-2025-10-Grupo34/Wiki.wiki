@@ -1,4 +1,4 @@
-## TutorApp Value proposal 
+## TutorApp value proposal 
 ## Micro-optimization strategies
 ## Features
 * See past booked sessions (Tutor) - Local storage strategy
