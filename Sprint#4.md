@@ -1,3 +1,5 @@
+## TutorApp Value proposal 
+## Micro-optimization strategies
 ## Features
 * See past booked sessions (Tutor) - Local storage strategy
 * Booking a session 
