@@ -40,9 +40,31 @@ By aligning personalized educational experiences with operational efficiency and
 * See reviews and rating
 * Get recommendations to get a better rating based on similar tutoring sessions comments
 ### New features
-* See past booked sessions (Tutor) - Local storage strategy
-* Booking a session 
-* Calendar for booked sessions (Student)
+#### See past booked sessions (Tutor) - Local storage strategy
+#### Booking a session 
+#### Calendar for booked sessions (Student)
+* Eventual Connectivity strategy: 
+
+The calendar feature implements a robust eventual connectivity system that handles intermittent network connections. The system uses Android's ConnectivityManager to monitor network availability and automatically updates the UI state accordingly. When offline, the calendar displays cached session data with a visual indicator showing that the data might be stale. The feature includes automatic retry mechanisms and connection pool management to handle network transitions smoothly. The flow for eventual connectivity is this: The user tries to access the calendar, if there is internet connection, a request is sent to the backend and it brings the booked sessions for the user, it proceeds to store them it on LRUCache object, this way if the user loses connection while on the app he can still see his booked sessions, it also saves them on local storage db room, this way the user can exit the app have offline access to his calendar of booked sessions. If the user tries to access the calendar and there isnt internet connection the app checks the cache, if there is it uses it but if there isnt anything on cache it will request the data from the local db (cache updates local db and viceversa), if there isnt data in the local db either then the user will se a verbose message explaining he needs to regain connection to see his booked sessions.
+
+* Caching strategy 
+
+The calendar feature implements an in-memory LRU cache system specifically for session data. The cache stores session information by date, allowing for quick access to sessions for specific days. The cache is automatically updated when new data is fetched from the server, and it's used to display session counts and availability in the calendar grid. The system includes visual indicators showing the intensity of sessions per day based on the cached data.
+* Local Storage 
+
+The calendar feature implements local persistence using Room Database with a dedicated BookedSessionCalendarEntity and its corresponding DAO. The system maintains a mapping layer between Room entities and domain models (BookedSession). Data is automatically persisted when fetched from the server, and the calendar uses this local storage as the primary data source when offline. The database is optimized for quick date-based queries and session filtering.
+
+* Multithreading
+
+The calendar feature implements a sophisticated multithreading strategy using Kotlin Coroutines. Database operations are executed on Dispatchers.IO to prevent blocking the main thread, while UI updates are performed on the main thread using StateFlow. The feature implements a layered loading pattern where data is first loaded from the local database, then updated from the server if network is available. This approach ensures smooth calendar navigation and session display regardless of network conditions.
+
+* EV Diagram
+![DataBase TutorApp - Página 4(4)](https://github.com/user-attachments/assets/8e2d9219-eebd-4eac-946c-0d479cc70c41)
+
+
+
+***
+
 ## Business Questions
 ### Past business questions
 * What universities and subjects have the highest demand for tutoring services? (Type 4)
@@ -63,3 +85,4 @@ By aligning personalized educational experiences with operational efficiency and
 * Which times of day generate the highest volume of tutoring sessions posts across all universities? (Type 2)
 ## Ethics Video
 * https://youtu.be/JeqoK1x43qM
+***
