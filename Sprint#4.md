@@ -54,7 +54,7 @@ The calendar feature implements an in-memory LRU cache system specifically for s
 
 The calendar feature implements local persistence using Room Database with a dedicated BookedSessionCalendarEntity and its corresponding DAO. The system maintains a mapping layer between Room entities and domain models (BookedSession). Data is automatically persisted when fetched from the server, and the calendar uses this local storage as the primary data source when offline. The database is optimized for quick date-based queries and session filtering.
 
-* Multithreading
+* Multithreading (Kotlin)
 
 The calendar feature implements a sophisticated multithreading strategy using Kotlin Coroutines. Database operations are executed on Dispatchers.IO to prevent blocking the main thread, while UI updates are performed on the main thread using StateFlow. The feature implements a layered loading pattern where data is first loaded from the local database, then updated from the server if network is available. This approach ensures smooth calendar navigation and session display regardless of network conditions.
 
