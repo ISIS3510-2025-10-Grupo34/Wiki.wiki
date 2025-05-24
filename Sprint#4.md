@@ -427,14 +427,24 @@ The system makes extensive use of Kotlin coroutines and coroutine dispatchers to
 #### A student can subscribe to a course
 
 * Eventual Connectivity strategy: 
+For this feature we employed a user-initiated retry mechanism for handling connectivity issues during the course subscription process. That works doing the following steps:
 
+ 1.   Initial Check: Before attempting to subscribe, the subscribe_course_screen.dart checks for an active internet connection using NetworkUtils.hasInternetConnection(). If no connection is detected, it displays an error message and allows the user to retry.
+ 2.   Service Level Attempt: If a connection is present, the SubscriptionService attempts the subscribeToCourse API call once. If this call fails due to a network-related issue (e.g., SocketException), an error is thrown.
+ 3.   Controller & UI Response: This error propagates to the SubscribeCourseController, which updates its state to an error condition. The UI (subscribe_course_screen.dart) observes this state and, if the error is identified as network-related, can again offer the user an option to retry the subscription.
 
-* Caching strategy 
+* Local storage strategy:
 
+Hive is the local storage solution used in this process, primarily to persist the user's progress while selecting a course and university for subscription. This is managed through the SubscribeProgressProvider, this provider is in charge of:
+
+1.    Saving Progress: When a student selects a university or a course on the subscribe_course_screen.dart, the SubscribeCourseController calls methods like selectUniversity or selectCourse. These methods, in turn, use the SubscribeProgressProvider to save the selected university and course into a Hive box (_subscribeBox). This ensures that if the user navigates away or the app restarts, their selections are not lost.
+2.    Restoring Progress: When the SubscribeCourseController initializes (_initController), it attempts to load any saved university and course selections from the SubscribeProgressProvider.
+3.    Clearing Progress: Upon a successful subscription, the SubscribeCourseController calls _subscribeProgressProvider.clearSubscriptionProgress() to remove the saved selections from Hive.
 
 
 * Multithreading (Dart)
-
+This feature primarily leverages Dart's asynchronous programming model (async/await) to handle network operations without blocking the main UI thread.
+Using network calls within SubscriptionService (e.g., subscribeToCourse, WorkspaceCourseAverageRating) and the methods in SubscribeCourseController that trigger these calls (e.g., submitSubscription, loadUniversities, _loadCourses) are marked async. This allows the application to remain responsive while waiting for network responses.
 
 ***
 
