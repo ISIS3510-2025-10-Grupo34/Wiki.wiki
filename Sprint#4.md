@@ -112,6 +112,22 @@ The switch to StateFlow led to a measurable reduction in battery usage (from 4,0
 
 ### Optimizations for tutor profile view
 
+**Profiler result before applying the micro-optimizations**
+
+For the flow starting from the tutor profile related to add tutoring session testing input validations, network gets and posts and eventual connectivity ssncearios these are the overview metrics:
+
+Higher memory register: 191 MB
+
+<img width="1800" alt="image" src="https://github.com/user-attachments/assets/a6e2a87d-8648-4c78-a447-6aa02bb03a20" />
+
+CPU: the highest regiter is around 10%
+
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/d432ad06-e5d6-4d8f-95d2-f26bfe1d1515" />
+
+Battery: the highest usage is 1.150.000μa
+
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/188d1eb6-c9ba-4897-bea8-4e6816ebc4df" />
+
 **Early return**
 
 <img width="1029" alt="image" src="https://github.com/user-attachments/assets/a939193c-b12b-423f-acc5-cd50c05c5c8c" />
