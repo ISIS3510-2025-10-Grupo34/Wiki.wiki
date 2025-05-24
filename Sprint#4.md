@@ -380,6 +380,8 @@ The system makes extensive use of Kotlin coroutines and coroutine dispatchers to
 * What is the average rating of tutors categorized by the university they belong to? (Type 4)
 * Which times of day generate the highest volume of tutoring sessions posts across all universities? (Type 2)
 * What is the average number of points earned per student per week, and how does it correlate with the number of sessions booked? (Type 4)
+* What is the percentage of active user for each university (Type 4)
+
 ## Ethics Video
 * https://youtu.be/JeqoK1x43qM
 ***
