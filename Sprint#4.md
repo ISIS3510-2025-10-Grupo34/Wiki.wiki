@@ -325,8 +325,23 @@ To improve this performance the compute method was used to create an isolate tha
 * Get recommendations to get a better rating based on similar tutoring sessions comments
 
 ### New features
-#### See past booked sessions (Tutor) - Local storage strategy
-#### Booking a session 
+#### For a tutor, sessions students have booked with him
+
+* Local storage and Eventual Connectivity strategy: 
+
+For robust offline access and a faster initial display, the Booked Sessions feature integrates a local storage strategy using the Room persistence library. We would define a BookedSessionEntity to represent the structured data of a booked session, including details like student information, course, date, time, and status. A corresponding DAO (Data Access Object) would provide suspend functions to insert, update, and query these entities (e.g., getUpcomingBookedSessionsByTutorId(tutorId): Flow<List<BookedSessionEntity>>). When session data is fetched from the network, it's simultaneously persisted into the Room database. The UI then observes a Flow from Room, making the local database the primary source of truth for displaying sessions. This allows tutors to view their previously synced booked sessions even when offline and ensures data persistence across app restarts.
+
+* Caching strategy 
+
+Our caching strategy for the Booked Sessions screen primarily focuses on an in-memory cache within the BookedSessionsViewModel and leverages HTTP caching via Retrofit/OkHttp. The ViewModel holds the list of fetched booked sessions (e.g., in a StateFlow<List<BookedSession>>). When the screen is first loaded or refreshed, the ViewModel requests data from a repository. This repository, in turn, makes a network call. If the server provides appropriate cache-control headers (like ETag or Last-Modified), OkHttp can cache responses and avoid re-downloading unchanged data on subsequent requests, serving it directly from its disk cache. The ViewModel's StateFlow then serves as an in-memory cache for the UI for the duration the screen is active, preventing redundant processing if the UI recomposes for other reasons and ensuring quick access to already loaded data.
+
+* Multithreading
+
+The multithreading and concurrency approach for the Booked Sessions feature is managed using Kotlin Coroutines to ensure the UI remains responsive. All network operations (fetching booked sessions via Retrofit) and database interactions (reading from or writing to Room) are performed on background threads. This is achieved by launching coroutines within viewModelScope in the BookedSessionsViewModel and utilizing Dispatchers.IO for these blocking I/O-bound tasks. Retrofit's suspend functions and Room's suspend functions or Flow-based queries inherently handle execution on appropriate background threads. The results (e.g., a List<BookedSession>) are then posted to a StateFlow in the ViewModel, which is collected by the Jetpack Compose UI on Dispatchers.Main, ensuring that UI updates are thread-safe and the user experience is smooth without any jank caused by long-running tasks on the main thread.
+
+* EV Diagram
+<img src="https://github.com/user-attachments/assets/3a7bdff6-de19-4615-b4ff-0d0ea45a3df4" width="600"/>
+
 #### Calendar for booked sessions (Student)
 * Eventual Connectivity strategy: 
 
@@ -345,8 +360,6 @@ The calendar feature implements a sophisticated multithreading strategy using Ko
 
 * EV Diagram
 ![DataBase TutorApp - Página 4(4)](https://github.com/user-attachments/assets/8e2d9219-eebd-4eac-946c-0d479cc70c41)
-
-
 
 #### Gamification for progress in the app (Student)
 * Eventual Connectivity strategy: 
