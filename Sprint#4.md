@@ -266,6 +266,22 @@ These imports were overloading the view with unnecessary resources and may affec
 
 the rating changes whenever the user taps a star. While this isn't extremely high frequency, it's an interaction that directly updates state. Using mutableIntStateOf ensures this update is as lightweight as possible by avoiding the unnecessary creation of Integer wrapper objects.
 
+**Profiler result after applying the micro-optimizations**
+
+Testing input validations, network gets and posts and eventual connectivity scencearios these are the overview metrics:
+
+Higher memory register: 179 MB, a 0.05% reduction
+
+<img width="1799" alt="image" src="https://github.com/user-attachments/assets/74f8b60e-94a1-47f3-99fd-059da6b607d8" />
+
+CPU: the highest regiter is around 10%, no changes but still a good result
+
+<img width="1800" alt="image" src="https://github.com/user-attachments/assets/72dc6be6-3cac-4638-a28a-6b3a1086b6e2" />
+
+Battery: the highest usage is 765.000μa, a 31.59% reduction
+
+<img width="1793" alt="image" src="https://github.com/user-attachments/assets/7aad4bf7-7158-45ef-bbc8-fd4675b61015" />
+
 ### Optimizations for all the app
 
 <img width="1327" alt="image" src="https://github.com/user-attachments/assets/584899b0-343e-4e1e-8980-6bfbca82e9de" />
