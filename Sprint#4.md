@@ -26,11 +26,9 @@ TutorApp generates revenue through a dual-stream approach:
 
 By aligning personalized educational experiences with operational efficiency and data-driven insights, TutorApp provides measurable value to students, tutors, and stakeholders. The platform not only simplifies access to academic support but also fosters a trusted tool for peer-to-peer learning.
 
-## Micro-optimization strategies
+## Micro-optimization strategies in Kotlin
 
-### Kotlin
-
-### LRUCache
+### LRUCache in student profile
 
 **Implementation before MO**
 
@@ -48,14 +46,14 @@ By aligning personalized educational experiences with operational efficiency and
 
 ![image](https://github.com/user-attachments/assets/86f2d4b7-6bc1-4615-a36a-d9474ae0bb8b)
 
-
 **Analysis**
 
 In this context, the LRUCache is responsible for storing user profile information, including the user's profile picture. This means that every time a user profile is accessed, the cache is checked first to quickly retrieve the data if it is already available, avoiding unnecessary network or database calls. Since profile pictures can be relatively large objects compared to simple text data, the efficiency of the cache directly impacts both the speed of profile loading and the overall memory usage of the application.
 With the original implementation, the cache may have suffered from inefficiencies, especially under concurrent access or when handling a large number of user profiles. This could lead to higher CPU usage, increased memory consumption, and potentially slower response times when accessing user profiles. The profiler data before the optimization reflected these issues, showing higher and more erratic CPU and memory usage, which could translate into slower profile loading and a less responsive user interface.
 After applying the micro-optimization to the LRUCache, the performance improved noticeably. The optimized cache uses thread-safe data structures and atomic operations, which allow multiple threads to access and update the cache more efficiently. This is particularly important in scenarios where several parts of the app might request user profile data simultaneously, such as when displaying lists of users or when users rapidly switch between profiles. The improved cache management also ensures that memory is used more efficiently, preventing the cache from growing uncontrollably and reducing the risk of memory leaks, which is crucial when storing large objects like images.
 The profiler results after the optimization show a clear reduction in both CPU and memory usage. This means that user profiles, including their pictures, are now loaded faster and with less impact on the device's resources. The app becomes more responsive, and the user experience is smoother, especially on devices with limited memory or when the app is under heavy use. Overall, optimizing the LRUCache in this context not only improves technical performance metrics but also has a direct positive effect on how quickly and smoothly users can interact with profile-related features in the app.
-## Bitmap processing with IO dispatcher
+
+## Bitmap processing with IO dispatcher in student profile
 
 **Implementation before MO**
 
@@ -87,7 +85,6 @@ Before the optimization, the profiling data reveals that the application suffere
 After implementing the optimization—moving image decoding to a background thread and leveraging Coil for image loading—the performance profile of the app improved dramatically. CPU usage became much smoother, with fewer and less pronounced spikes, and the baseline usage dropped, indicating that less work was being done on the main thread. Java heap memory usage dropped significantly to just 35 MB, and although the total memory footprint increased slightly to 183.1 MB, this is likely due to more efficient memory management and caching by Coil. The GPU rendering data now shows much shorter and less dense bars, with most frames rendered well below the 16ms threshold, resulting in a much smoother and more fluid UI experience. The system trace also improved, with the workload more evenly distributed across background threads and less time spent in the main and rendering threads. This confirms that image decoding and loading are now handled off the UI thread, freeing it up for smooth rendering and interaction.
 
 In summary, the optimization led to a significant reduction in main thread workload, lower memory usage, and a dramatic improvement in UI smoothness. These changes are clearly visible in the profiler and translate directly into a faster, more responsive, and visually pleasant experience for users when viewing or switching profiles. This case demonstrates how targeted micro-optimizations in image handling can have a profound impact on overall app performance and user satisfaction.
-
 
 ### Reactive state optimization in show and filter tutoring sessions activities
 
