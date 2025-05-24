@@ -273,6 +273,10 @@ To improve responsiveness and reduce unnecessary API calls, the gamification mod
 
 The system makes extensive use of Kotlin coroutines and coroutine dispatchers to manage concurrency safely and efficiently. Time-consuming operations such as database access and network communication are dispatched using Dispatchers.IO, preventing them from blocking the UI thread. UI-related updates and feedback messages, like snackbar alerts, are handled on Dispatchers.Main to ensure smooth rendering and user interaction. The architecture also leaves room for Dispatchers.Default to be employed for potential future tasks such as complex achievement rule evaluations. This multithreaded design guarantees responsiveness and stability throughout the app’s lifecycle.
 
+* Multithreading (Flutter)
+
+The calendar feature makes use of the compute method in Flutter. Instead of making all of the CPU and I/O intensive operations in the main process, compute creates a new isolate process that was the responsibility of fetching and formatting the needed data. In the meanwhile the main process can focus on rendering.
+
 * EV Diagram
 <img src="https://github.com/user-attachments/assets/3a7bdff6-de19-4615-b4ff-0d0ea45a3df4" width="600"/>
 
