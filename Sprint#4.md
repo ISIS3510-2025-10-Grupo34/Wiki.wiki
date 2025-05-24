@@ -27,6 +27,9 @@ TutorApp generates revenue through a dual-stream approach:
 By aligning personalized educational experiences with operational efficiency and data-driven insights, TutorApp provides measurable value to students, tutors, and stakeholders. The platform not only simplifies access to academic support but also fosters a trusted tool for peer-to-peer learning.
 
 ## Micro-optimization strategies
+
+### Kotlin
+
 ### LRUCache
 
 **Implementation before MO**
