@@ -323,6 +323,7 @@ To improve this performance the compute method was used to create an isolate tha
 * See notifications
 * See reviews and rating
 * Get recommendations to get a better rating based on similar tutoring sessions comments
+* See tutoring sessions pending to review
 
 ### New features
 #### For a tutor, sessions students have booked with him
