@@ -315,13 +315,13 @@ To improve this performance the compute method was used to create an isolate tha
 * Show tutoring sessions
 * Review a tutoring session
 * Send notifications
+
+**Sprint 3**
+
 * Student profile
 * Tutor profile
 * See notifications
 * See reviews and rating
-
-**Sprint 3**
-
 * Get recommendations to get a better rating based on similar tutoring sessions comments
 
 ### New features
