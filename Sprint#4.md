@@ -399,6 +399,17 @@ The system makes extensive use of Kotlin coroutines and coroutine dispatchers to
 * EV Diagram
 <img src="https://github.com/user-attachments/assets/3a7bdff6-de19-4615-b4ff-0d0ea45a3df4" width="600"/>
 
+#### A student can subscribe to a course
+
+* Eventual Connectivity strategy: 
+
+
+* Caching strategy 
+
+
+
+* Multithreading (Dart)
+
 
 ***
 
