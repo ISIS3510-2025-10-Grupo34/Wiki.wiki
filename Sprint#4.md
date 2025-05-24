@@ -112,6 +112,22 @@ The switch to StateFlow led to a measurable reduction in battery usage (from 4,0
 
 ### Optimizations for tutor profile view
 
+**Profiler result before applying the micro-optimizations**
+
+For the flow starting from the tutor profile related to add tutoring session testing input validations, network gets and posts and eventual connectivity ssncearios these are the overview metrics:
+
+Higher memory register: 191 MB
+
+<img width="1800" alt="image" src="https://github.com/user-attachments/assets/a6e2a87d-8648-4c78-a447-6aa02bb03a20" />
+
+CPU: the highest regiter is around 10%
+
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/d432ad06-e5d6-4d8f-95d2-f26bfe1d1515" />
+
+Battery: the highest usage is 1.150.000μa
+
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/188d1eb6-c9ba-4897-bea8-4e6816ebc4df" />
+
 **Early return**
 
 <img width="1029" alt="image" src="https://github.com/user-attachments/assets/a939193c-b12b-423f-acc5-cd50c05c5c8c" />
@@ -187,6 +203,8 @@ These imports were overloading the view with unnecessary resources and may affec
 the rating changes whenever the user taps a star. While this isn't extremely high frequency, it's an interaction that directly updates state. Using mutableIntStateOf ensures this update is as lightweight as possible by avoiding the unnecessary creation of Integer wrapper objects.
 
 ### Optimizations for all the app
+
+![performance in code](https://github.com/user-attachments/assets/22ffa2e0-2cc1-47f5-9469-6498a244d959)
 
 <img width="1327" alt="image" src="https://github.com/user-attachments/assets/584899b0-343e-4e1e-8980-6bfbca82e9de" />
 
