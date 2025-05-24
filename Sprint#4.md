@@ -63,6 +63,24 @@ The calendar feature implements a sophisticated multithreading strategy using Ko
 
 
 
+#### Gamification for progress in the app (Student)
+* Eventual Connectivity strategy: 
+
+The system embraces an eventual consistency model to accommodate users in offline conditions. When actions that would typically generate gamification updates—such as booking tutoring sessions or completing reviews—occur without internet access, they are not discarded. Instead, these updates are stored locally using Room and added to a retry queue. The application continually monitors network status, and once connectivity is restored, it automatically attempts to synchronize the queued updates with the backend. Users can also define a deadline (e.g., a specific time) after which the system will stop retrying. This strategy ensures data consistency while offering a seamless offline experience.
+
+* Caching strategy 
+
+To improve responsiveness and reduce unnecessary API calls, the gamification module includes an in-memory LRU (Least Recently Used) cache. This cache stores frequently accessed data such as the user’s gamification profile or leaderboard information. By doing so, the app avoids repeatedly querying the backend for the same data, thereby improving load times and conserving bandwidth. The LRU mechanism intelligently retains the most relevant data while discarding less-used items, ensuring optimal memory usage.
+
+
+* Multithreading (Kotlin)
+
+The system makes extensive use of Kotlin coroutines and coroutine dispatchers to manage concurrency safely and efficiently. Time-consuming operations such as database access and network communication are dispatched using Dispatchers.IO, preventing them from blocking the UI thread. UI-related updates and feedback messages, like snackbar alerts, are handled on Dispatchers.Main to ensure smooth rendering and user interaction. The architecture also leaves room for Dispatchers.Default to be employed for potential future tasks such as complex achievement rule evaluations. This multithreaded design guarantees responsiveness and stability throughout the app’s lifecycle.
+
+* EV Diagram
+<img src="https://github.com/user-attachments/assets/3a7bdff6-de19-4615-b4ff-0d0ea45a3df4" width="600"/>
+
+
 ***
 
 ## Business Questions
