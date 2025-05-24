@@ -27,20 +27,26 @@ By aligning personalized educational experiences with operational efficiency and
 
 ## Micro-optimization strategies
 ### LRUCache
-** Implementation before MO
+
+**Implementation before MO**
+
 ![image](https://github.com/user-attachments/assets/cc8a569e-7568-4827-85e6-b8d047198d3e)
 
-** Profiling before MO
+**Profiling before MO**
+
 ![image](https://github.com/user-attachments/assets/8cb59441-f7c0-450f-8ea3-843cf1ede359)
 
-** Implementation with MO
+**Implementation with MO**
+
 ![image](https://github.com/user-attachments/assets/1e121b9f-3afe-445b-8cc1-f1892261fa24)
 
-** Profiling with MO
+**Profiling with MO**
+
 ![image](https://github.com/user-attachments/assets/86f2d4b7-6bc1-4615-a36a-d9474ae0bb8b)
 
 
-** Analysis
+**Analysis**
+
 In this context, the LRUCache is responsible for storing user profile information, including the user's profile picture. This means that every time a user profile is accessed, the cache is checked first to quickly retrieve the data if it is already available, avoiding unnecessary network or database calls. Since profile pictures can be relatively large objects compared to simple text data, the efficiency of the cache directly impacts both the speed of profile loading and the overall memory usage of the application.
 With the original implementation, the cache may have suffered from inefficiencies, especially under concurrent access or when handling a large number of user profiles. This could lead to higher CPU usage, increased memory consumption, and potentially slower response times when accessing user profiles. The profiler data before the optimization reflected these issues, showing higher and more erratic CPU and memory usage, which could translate into slower profile loading and a less responsive user interface.
 After applying the micro-optimization to the LRUCache, the performance improved noticeably. The optimized cache uses thread-safe data structures and atomic operations, which allow multiple threads to access and update the cache more efficiently. This is particularly important in scenarios where several parts of the app might request user profile data simultaneously, such as when displaying lists of users or when users rapidly switch between profiles. The improved cache management also ensures that memory is used more efficiently, preventing the cache from growing uncontrollably and reducing the risk of memory leaks, which is crucial when storing large objects like images.
