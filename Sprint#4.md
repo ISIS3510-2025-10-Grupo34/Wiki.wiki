@@ -254,6 +254,10 @@ The calendar feature implements local persistence using Room Database with a ded
 
 The calendar feature implements a sophisticated multithreading strategy using Kotlin Coroutines. Database operations are executed on Dispatchers.IO to prevent blocking the main thread, while UI updates are performed on the main thread using StateFlow. The feature implements a layered loading pattern where data is first loaded from the local database, then updated from the server if network is available. This approach ensures smooth calendar navigation and session display regardless of network conditions.
 
+* Multithreading (Flutter)
+
+The calendar feature makes use of the compute method in Flutter. Instead of making all of the CPU and I/O intensive operations in the main process, compute creates a new isolate process that was the responsibility of fetching and formatting the needed data. In the meanwhile the main process can focus on rendering.
+
 * EV Diagram
 ![DataBase TutorApp - Página 4(4)](https://github.com/user-attachments/assets/8e2d9219-eebd-4eac-946c-0d479cc70c41)
 
@@ -273,9 +277,6 @@ To improve responsiveness and reduce unnecessary API calls, the gamification mod
 
 The system makes extensive use of Kotlin coroutines and coroutine dispatchers to manage concurrency safely and efficiently. Time-consuming operations such as database access and network communication are dispatched using Dispatchers.IO, preventing them from blocking the UI thread. UI-related updates and feedback messages, like snackbar alerts, are handled on Dispatchers.Main to ensure smooth rendering and user interaction. The architecture also leaves room for Dispatchers.Default to be employed for potential future tasks such as complex achievement rule evaluations. This multithreaded design guarantees responsiveness and stability throughout the app’s lifecycle.
 
-* Multithreading (Flutter)
-
-The calendar feature makes use of the compute method in Flutter. Instead of making all of the CPU and I/O intensive operations in the main process, compute creates a new isolate process that was the responsibility of fetching and formatting the needed data. In the meanwhile the main process can focus on rendering.
 
 * EV Diagram
 <img src="https://github.com/user-attachments/assets/3a7bdff6-de19-4615-b4ff-0d0ea45a3df4" width="600"/>
