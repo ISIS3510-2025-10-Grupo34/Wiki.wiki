@@ -88,6 +88,8 @@ In summary, the optimization led to a significant reduction in main thread workl
 
 ### Reactive state optimization in show and filter tutoring sessions activities
 
+---------------------------------------------
+
 Shift from using a mutableStateOf to a MutableStateFlow for handling the sessions list in ShowTutorsViewModel.
 
 Code After:
