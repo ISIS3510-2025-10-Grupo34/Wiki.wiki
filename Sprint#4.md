@@ -1,5 +1,6 @@
 ## TutorApp value proposal 
-TutorApp delivers a streamlined, intelligent, and personalized academic support experience by connecting students with qualified tutors through an intuitive digital platform. By leveraging data-driven insights and robust user features, TutorApp enhances the efficiency and accessibility of private tutoring for both students and tutors.
+TutorApp delivers a streamlined, intelligent, and personalized academic support experience by connecting students with qualified tutors through an intuitive digital platform. By leveraging data-driven insights and robust user features, TutorApp enhances the efficiency and accessibility of private tutoring for both students and tutors. Our main feature is allow the students search for tutoring sessions filtering by tutor, university and/or aubjects in order to get specific and personalized results.
+
 ### For Students
 TutorApp empowers students to take control of their learning by offering a personalized search engine that filters tutors based on university affiliation, subject expertise, and real-time availability. This ensures that learners are matched with the most relevant tutors for their academic needs. The platform provides a seamless session booking and secure payment system, enhancing convenience and usability. In-app ratings, reviews enable students to make informed choices, improving learning outcomes and overall satisfaction.
 
