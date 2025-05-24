@@ -303,6 +303,31 @@ To improve this performance the compute method was used to create an isolate tha
 ![image](https://github.com/user-attachments/assets/9fc46908-205d-470d-85ef-0a74f802e9b8)
 ![image](https://github.com/user-attachments/assets/f2249069-6af8-48f3-a3b5-27166a186491)
 
+### Optimizations for student home profile
+From the Student Home Page, a pagination system was implemented for loading tutoring sessions. Instead of fetching all sessions at once, they are now loaded page by page, and only the two most recently viewed pages are cached using the LRUCache library. This optimization aims to reduce the application's memory usage, as the previous approach downloaded all sessions at once, leading to unnecessary memory consumption.
+
+Below, a comparison of memory usage before the change is shown, along with the corresponding code implementation.
+![imagen](https://github.com/user-attachments/assets/d9d4869c-8358-4506-8d82-b7aa846af685)
+![imagen](htt
+![ss1](https://github.com/user-attachments/assets/0d2991c3-a012-45c5-8ba6-721a11e5076c)
+ps://github.com/user-attachments/assets/5711a393-8f60-4b1c-b523-44903727586b)
+
+![ss2](https://github.c
+![ss3](https://github.com/user-attachments/assets/a3eb2819-9cde-43c7-b686-a1525a25b478)
+om/user-attachments/assets/6a29565d-4993-4e4d-a219-afdbcccdaf4e)
+
+Next, we present how the new pagination system works and how the last two consulted pages are cached, including their respective memory usage statistics.
+
+![imagen](https://github.com/user-attachments/assets/889bd426-e736-432c-8b0c-d8aaebca9ea3)
+![imagen](https://github
+![ss4](https://github.com/user-attachments/assets/7285cb76-f62d-41d3-843a-cd2639c62dbc)
+.com/user-attachments/assets/2aad38bf-b6f9-4e91-8fe9-73b5beb8c0c4)
+
+As shown, the system went from managing 536 tutoring session instances with a total memory usage of 25.1 KB, to just 10 instances for the current page, using only 0.5 KB of memory.
+
+Regarding the LRUCache, it increased from storing 4 instances totaling 0.1 KB to 5 instances with a total size of 0.2 KB.
+
+This change significantly reduced memory usage, especially since the previous memory consumption was directly proportional to the total number of tutoring sessions in the database. Therefore, if more sessions were present, the implemented optimization would have resulted in an even greater reduction in the application's memory consumption.
 
 ## Features
 ### Past features 
