@@ -146,7 +146,7 @@ These imports were overloading the view with unnecessary resources.
 
 Now, all the colors are pointing to a single variable instead of being created everytime the same color is needed, this is important for memory optimization.
 
-**Remeber multiple used modfifiers**
+**Remember multiple used modfifiers**
 
 <img width="1319" alt="image" src="https://github.com/user-attachments/assets/5ba21f33-ff63-48eb-b073-2f5fa6fbf75e" />
 
@@ -162,7 +162,39 @@ In the context of TutorProfileHeader, which might contain a few IconButtons and 
 
 remember(key) { ... } acts as a memoization mechanism for calculations within your composables. It ensures that a calculation is only re-done if its direct dependencies (the keys) have changed.
 
+**Profiler result after applying the micro-optimizations**
+
+For the flow starting from the tutor profile related to add tutoring session testing input validations, network gets and posts and eventual connectivity ssncearios these are the overview metrics:
+
+Higher memory register: 171.8 MB, a 10.58% reduction
+
+<img width="1800" alt="image" src="https://github.com/user-attachments/assets/4be94ee1-398c-4565-9cde-608f0d987b2b" />
+
+CPU: the highest regiter is around 10%, no changes but still a good result
+
+<img width="1792" alt="image" src="https://github.com/user-attachments/assets/008e8243-ccc1-4853-aa53-1d2910c4d111" />
+
+Battery: the highest usage is 390.000μa, a 186.88% reduction
+
+<img width="1798" alt="image" src="https://github.com/user-attachments/assets/a1274b8c-9df1-4840-b017-d9c145d26cea" />
+
 ### Optimizations for post tutoring session view
+
+**Profiler result before applying the micro-optimizations**
+
+For the flow starting from the tutor profile related to add tutoring session testing input validations, network gets and posts and eventual connectivity ssncearios these are the overview metrics:
+
+Higher memory register: 191 MB
+
+<img width="1800" alt="image" src="https://github.com/user-attachments/assets/a6e2a87d-8648-4c78-a447-6aa02bb03a20" />
+
+CPU: the highest regiter is around 10%
+
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/d432ad06-e5d6-4d8f-95d2-f26bfe1d1515" />
+
+Battery: the highest usage is 1.150.000μa
+
+<img width="1795" alt="image" src="https://github.com/user-attachments/assets/188d1eb6-c9ba-4897-bea8-4e6816ebc4df" />
 
 **Removed unused imports**
 
@@ -187,6 +219,22 @@ Now, all the colors are pointing to a single variable instead of being created e
 <img width="1316" alt="image" src="https://github.com/user-attachments/assets/f1e4ec1f-b821-45a5-ba5c-467089f2e018" />
 
 Delete not used resources is important to not occupy dead space in memory and leave it free for other important resources.
+
+**Profiler result after applying the micro-optimizations**
+
+For the flow starting from the tutor profile related to add tutoring session testing input validations, network gets and posts and eventual connectivity ssncearios these are the overview metrics:
+
+Higher memory register: 171.8 MB, a 10.58% reduction
+
+<img width="1800" alt="image" src="https://github.com/user-attachments/assets/4be94ee1-398c-4565-9cde-608f0d987b2b" />
+
+CPU: the highest regiter is around 10%, no changes but still a good result
+
+<img width="1792" alt="image" src="https://github.com/user-attachments/assets/008e8243-ccc1-4853-aa53-1d2910c4d111" />
+
+Battery: the highest usage is 390.000μa, a 186.88% reduction
+
+<img width="1798" alt="image" src="https://github.com/user-attachments/assets/a1274b8c-9df1-4840-b017-d9c145d26cea" />
 
 ### Optimizations for write review view
 
