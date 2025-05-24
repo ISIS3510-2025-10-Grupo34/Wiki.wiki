@@ -288,6 +288,8 @@ Battery: the highest usage is 765.000μa, a 31.59% reduction
 
 Remove unsued resources in the res folder contributes to reduce the APK size and faster build times.
 
+<img width="941" alt="image" src="https://github.com/user-attachments/assets/3dd36cff-f0e4-49e4-a159-6a817affe779" />
+
 ## Micro-optimizations in Flutter
 ### Optimizations for calendar screen
 In this scenario we open the calendar screen from the student home screen. After looking at the profiling tool we can see it is taking the CPU 3 seconds from the time we click the button to the time it is finished rendering. A major culprit of this is the I/O and CPU intensive task of retrieving the appointment data and doing the json decoding. In the first snippets before the optimization these are being done in the main Flutter thread.
