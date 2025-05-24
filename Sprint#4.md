@@ -112,22 +112,6 @@ The switch to StateFlow led to a measurable reduction in battery usage (from 4,0
 
 ### Optimizations for tutor profile view
 
-**Profiler result before applying the micro-optimizations**
-
-For the flow starting from the tutor profile related to add tutoring session testing input validations, network gets and posts and eventual connectivity ssncearios these are the overview metrics:
-
-Higher memory register: 191 MB
-
-<img width="1800" alt="image" src="https://github.com/user-attachments/assets/a6e2a87d-8648-4c78-a447-6aa02bb03a20" />
-
-CPU: the highest regiter is around 10%
-
-<img width="1795" alt="image" src="https://github.com/user-attachments/assets/d432ad06-e5d6-4d8f-95d2-f26bfe1d1515" />
-
-Battery: the highest usage is 1.150.000μa
-
-<img width="1795" alt="image" src="https://github.com/user-attachments/assets/188d1eb6-c9ba-4897-bea8-4e6816ebc4df" />
-
 **Early return**
 
 <img width="1029" alt="image" src="https://github.com/user-attachments/assets/a939193c-b12b-423f-acc5-cd50c05c5c8c" />
@@ -204,11 +188,21 @@ the rating changes whenever the user taps a star. While this isn't extremely hig
 
 ### Optimizations for all the app
 
-![performance in code](https://github.com/user-attachments/assets/22ffa2e0-2cc1-47f5-9469-6498a244d959)
-
 <img width="1327" alt="image" src="https://github.com/user-attachments/assets/584899b0-343e-4e1e-8980-6bfbca82e9de" />
 
 Remove unsued resources in the res folder contributes to reduce the APK size and faster build times.
+### Optimizations for calendar screen
+In this scenario we open the calendar screen from the student home screen. After looking at the profiling tool we can see it is taking the CPU 3 seconds from the time we click the button to the time it is finished rendering. A major culprit of this is the I/O and CPU intensive task of retrieving the appointment data and doing the json decoding. In the first snippets before the optimization these are being done in the main Flutter thread.
+![image](https://github.com/user-attachments/assets/e9485ee4-e90e-450e-b31a-3fea584011d0)
+
+![image](https://github.com/user-attachments/assets/37ad7387-d743-4b4c-bd15-d3f6501a2832)
+![image](https://github.com/user-attachments/assets/25084719-5842-4af9-82c4-f4d6527669dc)
+
+To improve this performance the compute method was used to create an isolate that is in charge of the network and decoding operations, after doing this we found an improvement of approximately 10 times less CPU time.
+![image](https://github.com/user-attachments/assets/fe20dbdd-924a-4d3f-b799-00bebbaef851)
+![image](https://github.com/user-attachments/assets/9fc46908-205d-470d-85ef-0a74f802e9b8)
+![image](https://github.com/user-attachments/assets/f2249069-6af8-48f3-a3b5-27166a186491)
+
 
 ## Features
 ### Past features 
