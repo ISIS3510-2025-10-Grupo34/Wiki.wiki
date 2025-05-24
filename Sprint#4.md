@@ -340,7 +340,27 @@ Our caching strategy for the Booked Sessions screen primarily focuses on an in-m
 The multithreading and concurrency approach for the Booked Sessions feature is managed using Kotlin Coroutines to ensure the UI remains responsive. All network operations (fetching booked sessions via Retrofit) and database interactions (reading from or writing to Room) are performed on background threads. This is achieved by launching coroutines within viewModelScope in the BookedSessionsViewModel and utilizing Dispatchers.IO for these blocking I/O-bound tasks. Retrofit's suspend functions and Room's suspend functions or Flow-based queries inherently handle execution on appropriate background threads. The results (e.g., a List<BookedSession>) are then posted to a StateFlow in the ViewModel, which is collected by the Jetpack Compose UI on Dispatchers.Main, ensuring that UI updates are thread-safe and the user experience is smooth without any jank caused by long-running tasks on the main thread.
 
 * EV Diagram
-<img src="https://github.com/user-attachments/assets/3a7bdff6-de19-4615-b4ff-0d0ea45a3df4" width="600"/>
+
+<img width="517" alt="image" src="https://github.com/user-attachments/assets/3113ce3b-48a6-420e-8ce6-9bc210e9ce17" />
+
+#### Book a tutoring session
+
+Eventual Connectivity Strategy:
+
+The primary booking action (marking the session as booked in the backend) is an online-only operation as per your description. When the student taps the "Book" button: The app first checks for active internet connectivity.
+If Offline: The button click will not proceed with the booking API call. Ideally, it would provide feedback to the user (e.g., a Toast message "No internet connection. Please connect to book.") rather than "doing nothing" silently, as that can be confusing. The button might appear disabled if connectivity is known to be absent when the list view is rendered. If Online: The app proceeds to make the API call.
+
+* Caching strategy 
+
+The list of available tutoring sessions is the primary candidate for caching. This would involve the ViewModel hold the currently displayed list in a StateFlow or LiveData, sourced from Room. This provides quick access for UI recomposition.
+
+* Multithreading
+
+Performing the network API call to the backend to book the session (e.g., using Retrofit with suspend functions). This is launched within a viewModelScope or a custom coroutine scope.
+
+* EV Diagram
+
+<img width="509" alt="image" src="https://github.com/user-attachments/assets/94da0aac-5231-4856-b493-33c2abbd34c2" />
 
 #### Calendar for booked sessions (Student)
 * Eventual Connectivity strategy: 
