@@ -28,9 +28,17 @@ By aligning personalized educational experiences with operational efficiency and
 ## Micro-optimization strategies
 ### LRUCache
 ** Implementation before MO
+![image](https://github.com/user-attachments/assets/cc8a569e-7568-4827-85e6-b8d047198d3e)
+
 ** Profiling before MO
+![image](https://github.com/user-attachments/assets/8cb59441-f7c0-450f-8ea3-843cf1ede359)
+
 ** Implementation with MO
+![image](https://github.com/user-attachments/assets/1e121b9f-3afe-445b-8cc1-f1892261fa24)
+
 ** Profiling with MO
+![image](https://github.com/user-attachments/assets/86f2d4b7-6bc1-4615-a36a-d9474ae0bb8b)
+
 
 ** Analysis
 In this context, the LRUCache is responsible for storing user profile information, including the user's profile picture. This means that every time a user profile is accessed, the cache is checked first to quickly retrieve the data if it is already available, avoiding unnecessary network or database calls. Since profile pictures can be relatively large objects compared to simple text data, the efficiency of the cache directly impacts both the speed of profile loading and the overall memory usage of the application.
