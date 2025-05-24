@@ -52,8 +52,14 @@ With the original implementation, the cache may have suffered from inefficiencie
 After applying the micro-optimization to the LRUCache, the performance improved noticeably. The optimized cache uses thread-safe data structures and atomic operations, which allow multiple threads to access and update the cache more efficiently. This is particularly important in scenarios where several parts of the app might request user profile data simultaneously, such as when displaying lists of users or when users rapidly switch between profiles. The improved cache management also ensures that memory is used more efficiently, preventing the cache from growing uncontrollably and reducing the risk of memory leaks, which is crucial when storing large objects like images.
 The profiler results after the optimization show a clear reduction in both CPU and memory usage. This means that user profiles, including their pictures, are now loaded faster and with less impact on the device's resources. The app becomes more responsive, and the user experience is smoother, especially on devices with limited memory or when the app is under heavy use. Overall, optimizing the LRUCache in this context not only improves technical performance metrics but also has a direct positive effect on how quickly and smoothly users can interact with profile-related features in the app.
 ## Bitmap processing with IO dispatcher
+
 **Implementation before MO**
+
+![imagen](https://github.com/user-attachments/assets/c980dc20-3a7d-4318-93c7-9c8390d5b3f4)
+![imagen](https://github.com/user-attachments/assets/44900093-eb19-4771-ac40-085c9efa6107)
+
 **Profiling before MO**
+
 **Implementation with MO**
 **Profiling with MO**
 **Analysis**
