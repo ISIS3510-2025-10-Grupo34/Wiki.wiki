@@ -53,7 +53,7 @@ With the original implementation, the cache may have suffered from inefficiencie
 After applying the micro-optimization to the LRUCache, the performance improved noticeably. The optimized cache uses thread-safe data structures and atomic operations, which allow multiple threads to access and update the cache more efficiently. This is particularly important in scenarios where several parts of the app might request user profile data simultaneously, such as when displaying lists of users or when users rapidly switch between profiles. The improved cache management also ensures that memory is used more efficiently, preventing the cache from growing uncontrollably and reducing the risk of memory leaks, which is crucial when storing large objects like images.
 The profiler results after the optimization show a clear reduction in both CPU and memory usage. This means that user profiles, including their pictures, are now loaded faster and with less impact on the device's resources. The app becomes more responsive, and the user experience is smoother, especially on devices with limited memory or when the app is under heavy use. Overall, optimizing the LRUCache in this context not only improves technical performance metrics but also has a direct positive effect on how quickly and smoothly users can interact with profile-related features in the app.
 
-## Bitmap processing with IO dispatcher in student profile
+### Bitmap processing with IO dispatcher in student profile
 
 **Implementation before MO**
 
@@ -88,8 +88,6 @@ In summary, the optimization led to a significant reduction in main thread workl
 
 ### Reactive state optimization in show and filter tutoring sessions activities
 
----------------------------------------------
-
 Shift from using a mutableStateOf to a MutableStateFlow for handling the sessions list in ShowTutorsViewModel.
 
 Code After:
@@ -99,7 +97,6 @@ Code After:
 Code Before:
 
 ![image](https://github.com/user-attachments/assets/0d00f067-44b4-42d2-9559-610daa03db69)
-
 
 In this case StateFlow was more efficient than mutableStateOf when dealing with the larger and frequently-updated collections of tutoring sessions. The principal change was the energy comsumption at the beginnning of the moment of loading the collection.
 
@@ -112,8 +109,6 @@ Energy consumption before:
 ![image](https://github.com/user-attachments/assets/dc19a644-12b2-428c-b6a8-0073d47d2842)
 
 The switch to StateFlow led to a measurable reduction in battery usage (from 4,000,000 μAh to 500,000 μAh)
-
-
 
 ## Features
 ### Past features 
