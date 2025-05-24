@@ -60,11 +60,28 @@ The profiler results after the optimization show a clear reduction in both CPU a
 
 **Profiling before MO**
 
+![image](https://github.com/user-attachments/assets/55bd9b89-4093-4bfb-81c6-51965407c8e8)
+![image](https://github.com/user-attachments/assets/7691eccc-e563-4c28-b392-a267e001d032)
+![image](https://github.com/user-attachments/assets/f5f11fd5-f10b-4809-96e1-4923ec21d0c5)
+
 **Implementation with MO**
+
+![image](https://github.com/user-attachments/assets/e9cf7430-c100-44fa-8d60-8bc6b2d56aac)
+![image](https://github.com/user-attachments/assets/06efd047-9f87-4c54-b702-0f268580fd98)
+
+
 **Profiling with MO**
+![image](https://github.com/user-attachments/assets/1b39ef79-cdc0-433b-b3e1-6643706a29dc)
+![image](https://github.com/user-attachments/assets/2583d63b-866b-46f1-b8f3-3c9b0e917c79)
+![image](https://github.com/user-attachments/assets/a6df51f9-4308-4c81-a4ca-0542f7b9a3a4)
+
+
 **Analysis**
+
 Before the optimization, the profiling data reveals that the application suffered from frequent and significant CPU spikes, especially during profile image loading and screen transitions. The Java heap memory usage was also quite high, peaking at 257 MB, and the total memory footprint was 165.9 MB. These metrics indicate that a substantial amount of work was being done on the main thread, most likely due to synchronous Base64 decoding and bitmap creation. This heavy main thread workload is further reflected in the GPU rendering data, where numerous tall orange and red bars indicate a high number of janky frames and slow UI rendering. The system trace confirms this, showing that the main thread and rendering threads were heavily loaded, with a large portion of the wall clock time consumed by the app’s main and render threads. As a result, users would experience visible UI lag and stutter, especially when switching profiles or loading images.
+
 After implementing the optimization—moving image decoding to a background thread and leveraging Coil for image loading—the performance profile of the app improved dramatically. CPU usage became much smoother, with fewer and less pronounced spikes, and the baseline usage dropped, indicating that less work was being done on the main thread. Java heap memory usage dropped significantly to just 35 MB, and although the total memory footprint increased slightly to 183.1 MB, this is likely due to more efficient memory management and caching by Coil. The GPU rendering data now shows much shorter and less dense bars, with most frames rendered well below the 16ms threshold, resulting in a much smoother and more fluid UI experience. The system trace also improved, with the workload more evenly distributed across background threads and less time spent in the main and rendering threads. This confirms that image decoding and loading are now handled off the UI thread, freeing it up for smooth rendering and interaction.
+
 In summary, the optimization led to a significant reduction in main thread workload, lower memory usage, and a dramatic improvement in UI smoothness. These changes are clearly visible in the profiler and translate directly into a faster, more responsive, and visually pleasant experience for users when viewing or switching profiles. This case demonstrates how targeted micro-optimizations in image handling can have a profound impact on overall app performance and user satisfaction.
 ## Features
 ### Past features 
