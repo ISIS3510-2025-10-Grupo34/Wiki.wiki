@@ -83,6 +83,35 @@ Before the optimization, the profiling data reveals that the application suffere
 After implementing the optimization—moving image decoding to a background thread and leveraging Coil for image loading—the performance profile of the app improved dramatically. CPU usage became much smoother, with fewer and less pronounced spikes, and the baseline usage dropped, indicating that less work was being done on the main thread. Java heap memory usage dropped significantly to just 35 MB, and although the total memory footprint increased slightly to 183.1 MB, this is likely due to more efficient memory management and caching by Coil. The GPU rendering data now shows much shorter and less dense bars, with most frames rendered well below the 16ms threshold, resulting in a much smoother and more fluid UI experience. The system trace also improved, with the workload more evenly distributed across background threads and less time spent in the main and rendering threads. This confirms that image decoding and loading are now handled off the UI thread, freeing it up for smooth rendering and interaction.
 
 In summary, the optimization led to a significant reduction in main thread workload, lower memory usage, and a dramatic improvement in UI smoothness. These changes are clearly visible in the profiler and translate directly into a faster, more responsive, and visually pleasant experience for users when viewing or switching profiles. This case demonstrates how targeted micro-optimizations in image handling can have a profound impact on overall app performance and user satisfaction.
+
+
+### Reactive state optimization in show and filter tutoring sessions activities
+
+Shift from using a mutableStateOf to a MutableStateFlow for handling the sessions list in ShowTutorsViewModel.
+
+Code After:
+
+![image](https://github.com/user-attachments/assets/7eb800ff-023e-4838-a047-06737f8e862b)
+
+Code Before:
+
+![image](https://github.com/user-attachments/assets/0d00f067-44b4-42d2-9559-610daa03db69)
+
+
+In this case StateFlow was more efficient than mutableStateOf when dealing with the larger and frequently-updated collections of tutoring sessions. The principal change was the energy comsumption at the beginnning of the moment of loading the collection.
+
+Energy consumption after:
+
+![image](https://github.com/user-attachments/assets/a884e274-490d-4c5e-8b42-bc2b4195afda)
+
+Energy consumption before:
+
+![image](https://github.com/user-attachments/assets/dc19a644-12b2-428c-b6a8-0073d47d2842)
+
+The switch to StateFlow led to a measurable reduction in battery usage (from 4,000,000 μAh to 500,000 μAh)
+
+
+
 ## Features
 ### Past features 
 * Authentication (Login, Register, Logout)
