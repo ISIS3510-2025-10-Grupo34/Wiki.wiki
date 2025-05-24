@@ -363,15 +363,22 @@ The system makes extensive use of Kotlin coroutines and coroutine dispatchers to
 
 ## Business Questions
 ### Past business questions
+
+**Sprint 2**
+
 * What universities and subjects have the highest demand for tutoring services? (Type 4)
 * Which screens in the app do students spend the most time on? (Type 4)
 * How much time does it take for a user to create a profile? (Type 1-Type 3)
 * How many users upload a profile picture? (Type 3)
+
+**Sprint 3**
+
 * Which are the best rated tutors similar (course) to a tutor ? (Type 2)
 * What is the average time required to load the tutor profiles? (Type 1)
 * In what percentage of tutoring sessions booked does a student leave a review or a rating? (Type 2)
 * How long does a user take to schedule a tutoring session? (Type 5)
 * Which are the best-rated tutors? (Type 2)
+
 ### New business questions
 * What's the average rating score by subject? (Type 2)
 * What percentage of students book a session with a tutor 1 hour after a posted notification from the same tutor? (Type 3)
@@ -380,7 +387,7 @@ The system makes extensive use of Kotlin coroutines and coroutine dispatchers to
 * What is the average rating of tutors categorized by the university they belong to? (Type 4)
 * Which times of day generate the highest volume of tutoring sessions posts across all universities? (Type 2)
 * What is the average number of points earned per student per week, and how does it correlate with the number of sessions booked? (Type 4)
-* What is the percentage of active user for each university (Type 4)
+* What percentage of students book a sesión with a tutor after an hour of a posted notification from the same tutor? (Type 3)
 
 ## Ethics Video
 * https://youtu.be/JeqoK1x43qM
