@@ -110,6 +110,88 @@ Energy consumption before:
 
 The switch to StateFlow led to a measurable reduction in battery usage (from 4,000,000 μAh to 500,000 μAh)
 
+### Optimizations for tutor profile view
+
+**Early return**
+
+<img width="1029" alt="image" src="https://github.com/user-attachments/assets/a939193c-b12b-423f-acc5-cd50c05c5c8c" />
+
+This changed allowed to decide faster in the UI if a dialog must be shown or not and definitely if was not displayed before this function should return true.
+
+**Removed unused imports**
+
+<img width="1329" alt="image" src="https://github.com/user-attachments/assets/566e2a33-fa21-412b-bb59-19bde0c22703" />
+
+These imports were overloading the view with unnecessary resources.
+
+**Prevent creating repetitive but equal objects**
+
+<img width="1327" alt="image" src="https://github.com/user-attachments/assets/2285d4c5-c997-43ec-9baa-667bdc3f45ed" />
+
+Now, all the colors are pointing to a single variable instead of being created everytime the same color is needed, this is important for memory optimization.
+
+**Remeber multiple used modfifiers**
+
+<img width="1319" alt="image" src="https://github.com/user-attachments/assets/5ba21f33-ff63-48eb-b073-2f5fa6fbf75e" />
+
+<img width="1335" alt="image" src="https://github.com/user-attachments/assets/3c2d8e2a-b4bf-408f-98d2-893807e8678d" />
+
+In the context of TutorProfileHeader, which might contain a few IconButtons and could potentially recompose if, for example, currentUserInfo (which was passed to it) changes, remembering a shared iconButtonModifier is a sensible micro-optimization. It ensures that the styling part of those buttons doesn't contribute to unnecessary object churn during recompositions.
+
+**Prevent duplicated calculations**
+
+<img width="1312" alt="image" src="https://github.com/user-attachments/assets/9d256619-2864-4736-bc34-247292119233" />
+
+<img width="1179" alt="image" src="https://github.com/user-attachments/assets/553481be-c33a-4a93-8a1a-345f22d28165" />
+
+remember(key) { ... } acts as a memoization mechanism for calculations within your composables. It ensures that a calculation is only re-done if its direct dependencies (the keys) have changed.
+
+### Optimizations for post tutoring session view
+
+**Removed unused imports**
+
+<img width="1303" alt="image" src="https://github.com/user-attachments/assets/ac0e96cd-e04c-46bc-b80a-f76e2a187354" />
+
+These imports were overloading the view with unnecessary resources.
+
+**Use rememberSaveable instead of remember**
+
+<img width="1317" alt="image" src="https://github.com/user-attachments/assets/afb67f6c-01ae-45d0-a5d6-eccba36c52a7" />
+
+Its performance benefit comes from avoiding the cost of re-initializing and re-computing state that would otherwise be lost during these events. By restoring state efficiently, it makes the app feel faster and more responsive during these transitions, leading to a better user experience.
+
+**Prevent creating repetitive but equal objects**
+
+<img width="1317" alt="image" src="https://github.com/user-attachments/assets/3e873a0a-8a39-4178-a756-6fc2f200312e" />
+
+Now, all the colors are pointing to a single variable instead of being created everytime the same color is needed, this is important for memory optimization.
+
+**Remove unused resoruces**
+
+<img width="1316" alt="image" src="https://github.com/user-attachments/assets/f1e4ec1f-b821-45a5-ba5c-467089f2e018" />
+
+Delete not used resources is important to not occupy dead space in memory and leave it free for other important resources.
+
+### Optimizations for write review view
+
+**Removed unused imports**
+
+<img width="1317" alt="image" src="https://github.com/user-attachments/assets/be097493-57f7-499a-b756-de30ac30f169" />
+
+These imports were overloading the view with unnecessary resources and may affect the load time and memory space negatively.
+
+**Use mutableIntStateOf instead of mutableStateOf**
+
+<img width="1316" alt="image" src="https://github.com/user-attachments/assets/20d9b9c7-2402-48d0-b446-9e9b62bc6621" />
+
+the rating changes whenever the user taps a star. While this isn't extremely high frequency, it's an interaction that directly updates state. Using mutableIntStateOf ensures this update is as lightweight as possible by avoiding the unnecessary creation of Integer wrapper objects.
+
+### Optimizations for all the app
+
+<img width="1327" alt="image" src="https://github.com/user-attachments/assets/584899b0-343e-4e1e-8980-6bfbca82e9de" />
+
+Remove unsued resources in the res folder contributes to reduce the APK size and faster build times.
+
 ## Features
 ### Past features 
 * Authentication (Login, Register, Logout)
