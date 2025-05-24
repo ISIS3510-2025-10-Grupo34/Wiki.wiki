@@ -191,6 +191,8 @@ the rating changes whenever the user taps a star. While this isn't extremely hig
 <img width="1327" alt="image" src="https://github.com/user-attachments/assets/584899b0-343e-4e1e-8980-6bfbca82e9de" />
 
 Remove unsued resources in the res folder contributes to reduce the APK size and faster build times.
+
+## Micro-optimizations in Flutter
 ### Optimizations for calendar screen
 In this scenario we open the calendar screen from the student home screen. After looking at the profiling tool we can see it is taking the CPU 3 seconds from the time we click the button to the time it is finished rendering. A major culprit of this is the I/O and CPU intensive task of retrieving the appointment data and doing the json decoding. In the first snippets before the optimization these are being done in the main Flutter thread.
 ![image](https://github.com/user-attachments/assets/e9485ee4-e90e-450e-b31a-3fea584011d0)
