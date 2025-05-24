@@ -306,6 +306,9 @@ To improve this performance the compute method was used to create an isolate tha
 
 ## Features
 ### Past features 
+
+**Sprint 2**
+
 * Authentication (Login, Register, Logout)
 * Publish a tutoring session
 * Price recommendation for tutoring session 
@@ -316,7 +319,11 @@ To improve this performance the compute method was used to create an isolate tha
 * Tutor profile
 * See notifications
 * See reviews and rating
+
+**Sprint 3**
+
 * Get recommendations to get a better rating based on similar tutoring sessions comments
+
 ### New features
 #### See past booked sessions (Tutor) - Local storage strategy
 #### Booking a session 
